@@ -16,9 +16,15 @@
 
 号码规则：[江苏体彩网](https://api.js-lottery.com/wfzq/seven/wfzq/cms/post-13905.html)、[湖北福彩](https://www.hbfcw.cn/cfb/wfgz/202009/t20200921_386233.shtml)。
 
-打开软件时会自动随机播放内置轻柔 BGM，并沿用保存的音量。已有音乐播放时继续当前曲目；页面切换、后台返回和旋转屏幕不会重新触发播放。可在小黑猫页面或音乐通知中暂停及切歌。
+1.6.0 起，伙伴页和桌面组件固定连接酷我音乐（`cn.kuwo.player`），支持后台播放/暂停、上一首和下一首，显示酷我提供的当前歌名及状态。不会启动酷我界面、弹出播放器选择器或将控制指令发送给其他音乐软件。打开喵黑白不再自动播放原来的内置 BGM，以免打断酷我。
 
-桌面小猫组件的播放按钮向默认音乐播放器发送播放请求，音符按钮打开播放器。点击组件音乐入口会停止本应用 BGM，避免同时发声。播放器不支持标准播放请求时会打开播放器供手动选曲；有多个播放器且未设默认时，系统会提示选择。
+首次使用，在伙伴页的酷我连接设置中开启“喵黑白 · 酷我音乐控制”的通知使用权。播放列表按钮打开可拖动、可关闭的原生悬浮窗，另需开启“显示在其他应用上层”权限。悬浮窗通过前台服务在其他应用上方保留，关闭悬浮窗即结束该服务；歌曲实际由酷我播放。音量滑块调整系统媒体音量。
+
+后台控制依赖酷我提供的 Android 媒体会话。没有会话时，仅尝试向酷我可接收的后台媒体按钮接收器发送播放请求；若酷我被强制停止、后台被系统限制或该版本不开放接收器，需要先在酷我播放过一首歌才能继续连接。不会把“请求已发送”显示为“正在播放”。
+
+悬浮列表读取酷我通过 `MediaController.getQueue()` 公开的当前播放队列（最多显示 200 首），不读取酷我的私有数据库或账号云歌单。未公开队列时明确提示；只有酷我声明支持跳转队列歌曲时，列表才允许点歌。切换会话或队列变化后，过期的点歌请求会被拒绝。通知监听只处理酷我媒体会话，应用不保存或上传通知内容。Android 文档：[会话权限](https://developer.android.com/reference/android/media/session/MediaSessionManager#getActiveSessions(android.content.ComponentName))、[公开队列](https://developer.android.com/reference/android/media/session/MediaController#getQueue())、[悬浮窗权限](https://developer.android.com/reference/android/provider/Settings#ACTION_MANAGE_OVERLAY_PERMISSION)。
+
+本地检查包括 `KuwoPolicyTest`、`tests/bgm.browser.cjs` 的酷我控制/连接入口和状态回归，以及手机和 4K 横竖屏布局。实际酷我跨应用控制、系统授权、悬浮窗和厂商后台限制仍需在用户设备验证；本次按约定不连接手机或模拟器。
 
 需要 JDK 17 和 Android SDK Platform 35 / Build-Tools 35.0.0。这台电脑的工程目录内已经准备好这些工具。在 Windows PowerShell 中运行：
 

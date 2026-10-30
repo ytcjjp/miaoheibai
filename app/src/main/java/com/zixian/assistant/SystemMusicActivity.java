@@ -1,58 +1,73 @@
 package com.zixian.assistant;
 
 import android.app.Activity;
-import android.app.SearchManager;
-import android.content.ActivityNotFoundException;
-import android.content.ComponentName;
+import android.app.AlertDialog;
 import android.content.Intent;
-import android.content.pm.ResolveInfo;
+import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
-import android.provider.MediaStore;
+import android.provider.Settings;
 import android.widget.Toast;
 
 public final class SystemMusicActivity extends Activity {
+    private boolean awaitingOverlay;
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
-        if (state == null) openMusic("play".equals(getIntent().getAction()));
+        if (state != null) { finish(); return; }
+        String action = getIntent().getAction();
+        if ("setup".equals(action)) {
+            if (!KuwoMusic.installed(this)) { toast("请先安装或启用酷我音乐"); finish(); return; }
+            if (!KuwoMusic.access(this)) explainAccess();
+            else { toast("酷我通知使用权已开启"); finish(); }
+        } else if ("playlist".equals(action) || "open".equals(action)) {
+            if (!KuwoMusic.installed(this)) { toast("请先安装或启用酷我音乐"); finish(); return; }
+            if (!KuwoMusic.access(this)) explainAccess();
+            else if (!Settings.canDrawOverlays(this)) explainOverlay();
+            else showPlaylist();
+        } else {
+            if (!KuwoMusic.installed(this)) { toast("请先安装或启用酷我音乐"); finish(); return; }
+            if (!KuwoMusic.access(this)) { explainAccess(); return; }
+            String message = KuwoMusic.command(this, "play".equals(action) ? "play" : action, "", "");
+            if (!message.isEmpty()) toast(message);
+            CatWidget.updateAll(this); finish();
+        }
+    }
+    private void explainAccess() {
+        new AlertDialog.Builder(this).setTitle("连接酷我音乐")
+                .setMessage("开启喵黑白的通知使用权后，可读取酷我的歌曲与播放列表，并在后台控制播放和切歌。")
+                .setPositiveButton("去开启", (dialog, which) -> {
+                    try {
+                        Intent intent = new Intent(Build.VERSION.SDK_INT >= 30 ? Settings.ACTION_NOTIFICATION_LISTENER_DETAIL_SETTINGS : Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS);
+                        if (Build.VERSION.SDK_INT >= 30) intent.putExtra(Settings.EXTRA_NOTIFICATION_LISTENER_COMPONENT_NAME, KuwoMusic.listener(this).flattenToString());
+                        startActivity(intent);
+                    } catch (RuntimeException error) {
+                        try { startActivity(new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS)); }
+                        catch (RuntimeException ignored) { toast("请在系统设置中开启喵黑白的通知使用权"); }
+                    }
+                    finish();
+                }).setNegativeButton("暂不", (dialog, which) -> finish()).setOnCancelListener(dialog -> finish()).show();
+    }
+    private void explainOverlay() {
+        new AlertDialog.Builder(this).setTitle("开启悬浮播放列表")
+                .setMessage("允许喵黑白显示在其他应用上层后，可在桌面和其他应用上方查看播放列表。")
+                .setPositiveButton("去开启", (dialog, which) -> {
+                    try {
+                        awaitingOverlay = true;
+                        startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + getPackageName())));
+                    } catch (RuntimeException error) { toast("请在系统设置中开启显示在其他应用上层权限"); finish(); }
+                }).setNegativeButton("暂不", (dialog, which) -> finish()).setOnCancelListener(dialog -> finish()).show();
+    }
+    @Override protected void onResume() {
+        super.onResume();
+        if (awaitingOverlay) {
+            awaitingOverlay = false;
+            if (Settings.canDrawOverlays(this)) showPlaylist(); else finish();
+        }
+    }
+    private void showPlaylist() {
+        try { startForegroundService(new Intent(this, MusicOverlayService.class).setAction("show")); }
+        catch (RuntimeException error) { toast("播放列表未能打开，请重试"); }
         finish();
     }
-
-    private void openMusic(boolean play) {
-        Intent open = Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MUSIC);
-        ResolveInfo preferred = getPackageManager().resolveActivity(open, 0);
-        ComponentName player = null;
-        // A chooser is not a default player. Only accept an installed music handler.
-        if (preferred != null) {
-            for (ResolveInfo candidate : getPackageManager().queryIntentActivities(open, 0)) {
-                if (candidate.activityInfo.packageName.equals(preferred.activityInfo.packageName)
-                        && candidate.activityInfo.name.equals(preferred.activityInfo.name)) {
-                    player = new ComponentName(candidate.activityInfo.packageName, candidate.activityInfo.name);
-                    break;
-                }
-            }
-        }
-        stopService(new Intent(this, BgmService.class));
-        if (play) {
-            Intent request = new Intent(MediaStore.INTENT_ACTION_MEDIA_PLAY_FROM_SEARCH)
-                    .putExtra(SearchManager.QUERY, "")
-                    .putExtra(MediaStore.EXTRA_MEDIA_FOCUS, "vnd.android.cursor.item/audio");
-            if (player != null) request.setPackage(player.getPackageName());
-            if (launch(request)) return;
-        }
-        if (player != null) open = new Intent(Intent.ACTION_MAIN).setComponent(player);
-        if (launch(open)) {
-            if (play) Toast.makeText(this, "已打开音乐播放器，请选择音频播放", Toast.LENGTH_SHORT).show();
-            return;
-        }
-        if (launch(new Intent(MediaStore.INTENT_ACTION_MUSIC_PLAYER))) {
-            if (play) Toast.makeText(this, "已打开音乐播放器，请选择音频播放", Toast.LENGTH_SHORT).show();
-            return;
-        }
-        Toast.makeText(this, "没有可用的音乐播放器，请先安装或启用音乐应用", Toast.LENGTH_LONG).show();
-    }
-
-    private boolean launch(Intent intent) {
-        try { startActivity(intent); return true; }
-        catch (ActivityNotFoundException | SecurityException unavailable) { return false; }
-    }
+    private void toast(String message) { Toast.makeText(this, message, Toast.LENGTH_LONG).show(); }
 }

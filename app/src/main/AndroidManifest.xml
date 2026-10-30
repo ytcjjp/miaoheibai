@@ -7,15 +7,16 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.READ_CALENDAR" />
 
     <queries>
-        <intent><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.APP_MUSIC" /></intent>
-        <intent><action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH" /></intent>
-        <intent><action android:name="android.intent.action.MUSIC_PLAYER" /></intent>
+        <package android:name="cn.kuwo.player" />
     </queries>
 
     <application
@@ -35,6 +36,14 @@
         </activity>
         <activity android:name=".SystemMusicActivity" android:exported="false" android:excludeFromRecents="true"
             android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <service android:name=".KuwoNotificationListener" android:exported="true"
+            android:label="@string/kuwo_listener_name" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter><action android:name="android.service.notification.NotificationListenerService" /></intent-filter>
+        </service>
+        <service android:name=".MusicOverlayService" android:exported="false" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User opened draggable floating controls and live play queue for Kuwo Music; ends when the floating window is closed." />
+        </service>
         <receiver android:name=".TimerReceiver" android:exported="false" />
         <receiver android:name=".CatWidget" android:exported="false" android:label="@string/cat_widget_name">
             <intent-filter>

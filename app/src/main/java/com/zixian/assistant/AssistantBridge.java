@@ -110,6 +110,29 @@ final class AssistantBridge {
 
     @JavascriptInterface public String bgmState() { return BgmStore.state(activity).toString(); }
 
+    @JavascriptInterface public String kuwoState() { return KuwoMusic.snapshot(activity).toString(); }
+
+    @JavascriptInterface public void kuwoControl(String action) {
+        activity.runOnUiThread(() -> {
+            String message = KuwoMusic.command(activity, action, "", "");
+            if (!message.isEmpty()) error("message", message);
+            CatWidget.updateAll(activity);
+        });
+    }
+
+    @JavascriptInterface public String kuwoVolume(int value) { return KuwoMusic.volume(activity, value).toString(); }
+
+    @JavascriptInterface public void kuwoSetup() { musicActivity("setup"); }
+
+    @JavascriptInterface public void kuwoPlaylist() { musicActivity("playlist"); }
+
+    private void musicActivity(String action) {
+        activity.runOnUiThread(() -> {
+            try { activity.startActivity(new Intent(activity, SystemMusicActivity.class).setAction(action)); }
+            catch (RuntimeException error) { error("message", "酷我连接入口暂时不可用，请重试"); }
+        });
+    }
+
     @JavascriptInterface public void bgmControl(String action) {
         activity.runOnUiThread(() -> {
             try {

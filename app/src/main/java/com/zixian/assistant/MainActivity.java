@@ -20,11 +20,10 @@ public final class MainActivity extends Activity {
     private WebView webView;
     private AssistantBridge assistantBridge;
     private boolean pageReady;
-    private boolean startLaunchMusic;
 
     @Override public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        startLaunchMusic = savedInstanceState == null;
+        stopService(new Intent(this, BgmService.class));
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
         Window window = getWindow();
         window.setStatusBarColor(0xFFFFF0EC);
@@ -50,15 +49,6 @@ public final class MainActivity extends Activity {
         setContentView(webView);
         webView.loadUrl("file:///android_asset/index.html");
         WeatherJobService.schedule(this);
-    }
-
-    @Override protected void onStart() {
-        super.onStart();
-        if (startLaunchMusic) {
-            startLaunchMusic = false;
-            try { BgmService.command(this, "launch"); }
-            catch (RuntimeException exception) { assistantBridge.error("bgm", "背景音乐暂时无法启动，可在小黑猫页面点击播放"); }
-        }
     }
 
     @Override protected void onResume() {

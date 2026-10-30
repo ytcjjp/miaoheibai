@@ -115,14 +115,23 @@ public final class CatWidget extends AppWidgetProvider {
             view.setOnClickPendingIntent(R.id.cat_widget_name, open(context, "cat", 31));
             view.setOnClickPendingIntent(R.id.cat_widget_message, open(context, "cat", 31));
             view.setOnClickPendingIntent(R.id.cat_widget_settings, open(context, "cat-settings", 32));
-            view.setTextViewText(R.id.cat_widget_music_title, context.getString(R.string.system_music_title));
-            view.setTextViewText(R.id.cat_widget_music_status, context.getString(R.string.system_music_ready));
-            view.setImageViewResource(R.id.cat_widget_music_toggle, R.drawable.bgm_icon_play);
-            view.setContentDescription(R.id.cat_widget_music_toggle, context.getString(R.string.system_music_play));
-            view.setOnClickPendingIntent(R.id.cat_widget_music_toggle, systemMusic(context, id, true));
-            view.setOnClickPendingIntent(R.id.cat_widget_music_open, systemMusic(context, id, false));
-            view.setOnClickPendingIntent(R.id.cat_widget_music_title, systemMusic(context, id, false));
-            view.setOnClickPendingIntent(R.id.cat_widget_music_status, systemMusic(context, id, false));
+            JSONObject music = KuwoMusic.snapshot(context);
+            boolean active = music.optString("status").equals("playing") || music.optString("status").equals("loading");
+            view.setTextViewText(R.id.cat_widget_music_title, music.optString("title", "酷我音乐"));
+            view.setTextViewText(R.id.cat_widget_music_status, music.optString("message").isEmpty()
+                    ? music.optString("artist") + (active ? " · 播放中" : " · 已暂停") : music.optString("message"));
+            view.setImageViewResource(R.id.cat_widget_music_toggle, active ? R.drawable.bgm_icon_pause : R.drawable.bgm_icon_play);
+            view.setContentDescription(R.id.cat_widget_music_toggle, active ? "暂停酷我音乐" : "播放酷我音乐");
+            view.setBoolean(R.id.cat_widget_music_previous, "setEnabled", music.optBoolean("canPrevious"));
+            view.setBoolean(R.id.cat_widget_music_next, "setEnabled", music.optBoolean("canNext"));
+            view.setBoolean(R.id.cat_widget_music_toggle, "setEnabled", !music.optBoolean("access")
+                    || music.optBoolean(active ? "canPause" : "canPlay"));
+            view.setOnClickPendingIntent(R.id.cat_widget_music_toggle, systemMusic(context, id, "toggle"));
+            view.setOnClickPendingIntent(R.id.cat_widget_music_previous, systemMusic(context, id, "previous"));
+            view.setOnClickPendingIntent(R.id.cat_widget_music_next, systemMusic(context, id, "next"));
+            view.setOnClickPendingIntent(R.id.cat_widget_music_open, systemMusic(context, id, "playlist"));
+            view.setOnClickPendingIntent(R.id.cat_widget_music_title, systemMusic(context, id, "setup"));
+            view.setOnClickPendingIntent(R.id.cat_widget_music_status, systemMusic(context, id, "setup"));
             return view;
     }
 
@@ -149,9 +158,9 @@ public final class CatWidget extends AppWidgetProvider {
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
     }
 
-    private static PendingIntent systemMusic(Context context, int id, boolean play) {
-        Intent intent = new Intent(context, SystemMusicActivity.class).setAction(play ? "play" : "open")
-                .setData(Uri.parse("zixian-cat://widget/" + id + "/system-music/" + (play ? "play" : "open")));
+    private static PendingIntent systemMusic(Context context, int id, String action) {
+        Intent intent = new Intent(context, SystemMusicActivity.class).setAction(action)
+                .setData(Uri.parse("zixian-cat://widget/" + id + "/kuwo/" + action));
         return PendingIntent.getActivity(context, id, intent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
     }
 }

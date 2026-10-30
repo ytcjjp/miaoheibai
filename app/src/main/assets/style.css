@@ -238,3 +238,9 @@ button:disabled { opacity:.45; cursor:default; }
 .bgm-row .icon-button { flex:none; width:38px; height:38px; background:#fff1d9; box-shadow:none; }.bgm-row .icon-button:last-child { background:#eaf5ef; }
 .bgm-volume { display:flex; align-items:center; gap:12px; height:43px; margin-top:6px; }.bgm-volume img { width:18px; height:18px; opacity:.5; }
 .bgm-volume input { flex:1; width:100%; min-width:0; height:20px; accent-color:#cc8e80; cursor:pointer; }.bgm-volume output { width:36px; text-align:right; font-size:11px; color:#9f877c; font-variant-numeric:tabular-nums; }
+.music-provider { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; color:var(--mint-dark); font-size:12px; font-weight:650; }
+.music-provider .icon-button { width:36px; height:36px; box-shadow:none; background:#edf6f0; }
+.music-controls { display:flex; justify-content:center; gap:16px; margin:12px 0 4px; }
+.music-controls .icon-button { width:44px; height:44px; flex:none; box-shadow:none; background:#edf6f0; }
+.music-controls #bgm-toggle { background:#fff2c8; }
+.music-previous { transform:rotate(180deg); }

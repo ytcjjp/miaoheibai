@@ -193,9 +193,16 @@
         <button data-cat-action="rest" type="button"><img id="cat-rest-icon" src="icons/moon.svg" alt=""><span id="cat-rest-label">睡觉</span></button>
       </div>
       <button id="pin-cat-widget" class="primary-button" type="button"><img src="icons/panels-top-left.svg" alt="">把两只猫咪放到桌面</button>
-      <section class="bgm-player" aria-label="背景音乐">
-        <div class="bgm-row"><img class="bgm-symbol" src="icons/music-2.svg" alt=""><div class="bgm-copy"><strong id="bgm-title">轻柔 BGM</strong><span id="bgm-status" role="status">点击播放 · 随机轮播</span></div><button id="bgm-toggle" class="icon-button" type="button" aria-label="播放背景音乐" title="播放背景音乐"><img id="bgm-toggle-icon" src="icons/play.svg" alt=""></button><button id="bgm-next" class="icon-button" type="button" aria-label="随机下一首" title="随机下一首"><img src="icons/skip-forward.svg" alt=""></button></div>
-        <label class="bgm-volume" for="bgm-volume"><img src="icons/volume-2.svg" alt=""><input id="bgm-volume" type="range" min="0" max="100" value="35" aria-label="背景音乐音量"><output id="bgm-volume-value" for="bgm-volume">35%</output></label>
+      <section class="bgm-player" aria-label="酷我音乐">
+        <div class="music-provider"><span>酷我音乐</span><button id="bgm-connect" class="icon-button" type="button" aria-label="酷我连接设置" title="酷我连接设置"><img src="icons/settings-2.svg" alt=""></button></div>
+        <div class="bgm-row"><img class="bgm-symbol" src="icons/music-2.svg" alt=""><div class="bgm-copy"><strong id="bgm-title">酷我音乐</strong><span id="bgm-status" role="status">等待连接酷我</span></div></div>
+        <div class="music-controls" role="group" aria-label="酷我播放控制">
+          <button id="bgm-previous" class="icon-button" type="button" aria-label="上一首" title="上一首"><img class="music-previous" src="icons/skip-forward.svg" alt=""></button>
+          <button id="bgm-toggle" class="icon-button" type="button" aria-label="播放酷我音乐" title="播放酷我音乐"><img id="bgm-toggle-icon" src="icons/play.svg" alt=""></button>
+          <button id="bgm-next" class="icon-button" type="button" aria-label="下一首" title="下一首"><img src="icons/skip-forward.svg" alt=""></button>
+          <button id="bgm-playlist" class="icon-button" type="button" aria-label="悬浮播放列表" title="悬浮播放列表"><img src="icons/list-todo.svg" alt=""></button>
+        </div>
+        <label class="bgm-volume" for="bgm-volume"><img src="icons/volume-2.svg" alt=""><input id="bgm-volume" type="range" min="0" max="100" value="0" aria-label="媒体音量"><output id="bgm-volume-value" for="bgm-volume">0%</output></label>
       </section>
       <div class="cat-shortcuts"><button id="cat-focus" class="text-action"><img src="icons/clock.svg" alt="">一起专注</button><button id="cat-tasks" class="text-action"><img src="icons/list-todo.svg" alt="">看看待办</button></div>
       <p id="cat-days" class="cat-days">这是我们相伴的第 1 天</p>

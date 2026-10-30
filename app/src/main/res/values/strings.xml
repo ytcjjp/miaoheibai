@@ -18,8 +18,9 @@
     <string name="bgm_ready">点击播放 · 随机轮播</string>
     <string name="bgm_play">播放背景音乐</string>
     <string name="bgm_next">随机下一首</string>
-    <string name="system_music_title">系统音乐</string>
-    <string name="system_music_ready">默认音乐播放器</string>
-    <string name="system_music_play">播放系统音乐</string>
-    <string name="system_music_open">打开音乐播放器</string>
+    <string name="system_music_title">酷我音乐</string>
+    <string name="system_music_ready">点击连接酷我音乐</string>
+    <string name="system_music_play">播放酷我音乐</string>
+    <string name="system_music_open">悬浮播放列表</string>
+    <string name="kuwo_listener_name">喵黑白 · 酷我音乐控制</string>
 </resources>
