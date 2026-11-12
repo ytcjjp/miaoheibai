@@ -1,0 +1,334 @@
+{
+  "recipes/photos/785ae6391170683e4467.webp": {
+    "path": "dishes/vegetable_dish/白灼菜心/白灼菜心.jpg",
+    "sha256": "248bab4e88211947d0f87b31942b164625f71da1b93bae6b6a8ab4e9548bcfe0"
+  },
+  "recipes/photos/68f3bb05b78116eea6ef.webp": {
+    "path": "dishes/vegetable_dish/地三鲜/地三鲜.jpg",
+    "sha256": "0e16f9819927482186a8c0d6547567d85ab08d63f58c19f76d89ddfc5096d1e9"
+  },
+  "recipes/photos/6ea89b1f222f61a9b5e4.webp": {
+    "path": "dishes/vegetable_dish/蚝油三鲜菇/1.jpeg",
+    "sha256": "d5ac9d8334d6b193f40ef026b56266c6bd256699cf8e0ab06e0e8490f0c0aae0"
+  },
+  "recipes/photos/b76b1cd9b4f8a3ccf446.webp": {
+    "path": "dishes/vegetable_dish/蚝油三鲜菇/2.jpeg",
+    "sha256": "05e68c2e8b4000c18a14f4d41cd77dd9352d07fa75902117ba5116423d17c1d2"
+  },
+  "recipes/photos/21205cf2a4ca325d1a4d.webp": {
+    "path": "dishes/vegetable_dish/红烧冬瓜/1.jpeg",
+    "sha256": "914402d8cc995e0b9a6378808525abb354b133a6a7df7754e81b575febcf3e46"
+  },
+  "recipes/photos/08608f3416610b4c6827.webp": {
+    "path": "dishes/vegetable_dish/红烧冬瓜/2.jpeg",
+    "sha256": "97542f25fa22879f4abfd29b87a62e9d21b504a30ee14d097218c4d927869aaf"
+  },
+  "recipes/photos/2f41f8fb1dcf29dcde3f.webp": {
+    "path": "dishes/vegetable_dish/虎皮青椒/虎皮青椒.jpg",
+    "sha256": "b0d3b6f90da100e507743c3f38c011953e060fba98a6a75314bffa2b6282076b"
+  },
+  "recipes/photos/508f6bd9a7c834bf54ce.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/1.jpg",
+    "sha256": "6b387fcefc4b6bea6c9ee316935d43be5c4c5b2856fb582bc608924f4caa5da9"
+  },
+  "recipes/photos/4708a4dc658ea73018e7.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/2.jpg",
+    "sha256": "77f0581bafd331ae358dc70089c5daa2d8e95f5de87203be674e351662160abf"
+  },
+  "recipes/photos/31cb8fb7ee05c087e1ad.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/3.jpg",
+    "sha256": "b6a23ea3fd59061bfade5043439330378b6efa28ebe9cfe4c769690515cb97bc"
+  },
+  "recipes/photos/16164f5ca88983a20dd9.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/4.jpg",
+    "sha256": "6ffe9df701a5a65055a3acaf58c5acf9ba888b66c2f57be86bf0b68427b073c4"
+  },
+  "recipes/photos/88dca2c5aebef1de2bc9.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/5.jpg",
+    "sha256": "05c5549bb550a2f31f9e8e42b93e5fcb3f751addfdb5ad451d4630d89c41aaf9"
+  },
+  "recipes/photos/3e35d9d04d431c5e7eb4.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/6.jpg",
+    "sha256": "23e062963abe89c083e622e31f4148a8e51862db766d16755661d08202100d99"
+  },
+  "recipes/photos/28cb427621c7ab2c6344.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/7.jpg",
+    "sha256": "cd2fe2d3f82d7b91ee4283afe17c80e8bbd81b8fd59fc03d37163dae408d0cd6"
+  },
+  "recipes/photos/0863ef17b434ed7b130f.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/8.jpg",
+    "sha256": "218cea24b24fc7d5ea8ac85755ffdbdbc8c13f42820b4190622975470cf4b653"
+  },
+  "recipes/photos/8f282f1ae0d9d93c1b94.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/9.jpg",
+    "sha256": "d51944b2cf2b176397b032ab77b46bce2c2b6b8d24692ef0530ddf82ef387498"
+  },
+  "recipes/photos/232b64be5df089e83156.webp": {
+    "path": "dishes/vegetable_dish/凉拌木耳/10.jpg",
+    "sha256": "af7c92237598a0fb13f5f61490229872ec43a840e1b3e5c0200b81281dd6b486"
+  },
+  "recipes/photos/2f1bf4ee3e682be9563f.webp": {
+    "path": "dishes/vegetable_dish/凉拌莴笋/1.jpeg",
+    "sha256": "da47a62fbbb83ead8de1fcb6e9ceaeb7c7bb066056dfc4a555f96acada934254"
+  },
+  "recipes/photos/9c2a0aa2f4aa909033c2.webp": {
+    "path": "dishes/vegetable_dish/蒜蓉空心菜/1.JPG",
+    "sha256": "99de1c708aaca437bf84ca9974c15a640e8a9e4c6ad5e0d3be0177b9f158602f"
+  },
+  "recipes/photos/a9209e6ba07406a3e724.webp": {
+    "path": "dishes/vegetable_dish/糖拌西红柿/火山飘雪.jpg",
+    "sha256": "e2d42dedd6d22bbb0d850a92501b0e3eca4cc69e2a7f29c93da17ca676c40269"
+  },
+  "recipes/photos/13745b83f3e8b343cf1f.webp": {
+    "path": "dishes/meat_dish/冬瓜酿肉/冬瓜形状.jpg",
+    "sha256": "ef2aab3e4bed8d05164662a010dd0c7ff30e3094313d2bd64d422c877eb9465d"
+  },
+  "recipes/photos/d7087c95eb1df423b0f9.webp": {
+    "path": "dishes/meat_dish/冬瓜酿肉/腌制好的冬瓜.jpg",
+    "sha256": "ea8ab3dfedd92933693ba093c0109f0b1a6d14cdf7863172dcb5bba05d37dabe"
+  },
+  "recipes/photos/c42e65b4bd62ae38594c.webp": {
+    "path": "dishes/meat_dish/冬瓜酿肉/卷肉.jpg",
+    "sha256": "6752e4d7b9f446df4d128adf19398431561b1bbb26b4b9f0c7d3c96e255a9706"
+  },
+  "recipes/photos/569b9298dd4856100c2e.webp": {
+    "path": "dishes/meat_dish/冬瓜酿肉/摆盘.jpg",
+    "sha256": "ba4e4eb74045703c68640fd37e9174f15af860455505ee05c954abf1f3983752"
+  },
+  "recipes/photos/523dec80f5a221d01a97.webp": {
+    "path": "dishes/meat_dish/冬瓜酿肉/打鸡蛋.jpg",
+    "sha256": "534185e1d4c624f79f719fa5a3584837abfca0995d93549d79982dd4aa02baf2"
+  },
+  "recipes/photos/9dbd9917b83f1246c99c.webp": {
+    "path": "dishes/meat_dish/冬瓜酿肉/冬瓜酿肉成品.jpg",
+    "sha256": "9a8f2b4a85422c2fd8eea18216bf79dfc319136a37e7bdeff0e7a3ef96104233"
+  },
+  "recipes/photos/4e353cf701a51f48325b.webp": {
+    "path": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.jpg",
+    "sha256": "f737a7382a5b3179cbbb8a2b3eab7d54b5d7e8cd546c4450fda5aa1280438083"
+  },
+  "recipes/photos/ff34d192e2fd572f2c74.webp": {
+    "path": "dishes/meat_dish/红烧肉/000.jpg",
+    "sha256": "131a11f1b61af49ca356c6cb37191abc683b9986b74ba305ccee1c3de0c017c1"
+  },
+  "recipes/photos/ee530055f859da3af2ed.webp": {
+    "path": "dishes/meat_dish/红烧肉/001.jpg",
+    "sha256": "859b064b4dbd6de6c6a955ed6a5bb78b1cd2f8d680478709a85a102c8e88c90d"
+  },
+  "recipes/photos/b7b76fe99ce98b951e43.webp": {
+    "path": "dishes/meat_dish/红烧猪蹄/红烧猪蹄.jpg",
+    "sha256": "f472c034f192126841b0a41b31f2873e237cb5bf1161886d7705821439d4c79e"
+  },
+  "recipes/photos/ceba3e2a1d3086b9c839.webp": {
+    "path": "dishes/meat_dish/咖喱肥牛/咖喱肥牛.jpg",
+    "sha256": "bdb9a7a1bd7ce78979d5be187b766f5b21be0699f02fdaf11dc8d78829c2aff5"
+  },
+  "recipes/photos/eab2c07d114e8eaf50a2.webp": {
+    "path": "dishes/meat_dish/口水鸡/口水鸡.jpg",
+    "sha256": "1ad6225462a5be9fc151bfe50358252f37cd19dbe103cd56d851ce86c97c3363"
+  },
+  "recipes/photos/6825cbdf8cd1c1e5f88a.webp": {
+    "path": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝_焯水.jpg",
+    "sha256": "a70bcbad04a6d7096f9d19853630a051df0156a4763d302f188ba72dc63ff694"
+  },
+  "recipes/photos/c9f9dbaf84a1cdded8ea.webp": {
+    "path": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝_撕.jpg",
+    "sha256": "e18552843cadbaf83bc0904868f02e9a48c34cdeb006979306fdce9d2a47634b"
+  },
+  "recipes/photos/6348f6e5b8a901ee699e.webp": {
+    "path": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝.jpg",
+    "sha256": "327e92b7ba7225efb3a390062b6422a8974085434f9c0447bb549725190b7385"
+  },
+  "recipes/photos/270ae06c5c6760527a62.webp": {
+    "path": "dishes/meat_dish/麻婆豆腐/1.jpeg",
+    "sha256": "5cde51a795d9ac3f5d3d360066f442f58a38249a2ec23c3cc130020c2f9d6d74"
+  },
+  "recipes/photos/8cc3922dee5e305a5897.webp": {
+    "path": "dishes/meat_dish/糖醋排骨/1.jpeg",
+    "sha256": "dfad915428d6646d777fb05381c1fb0a375dfd2d610e7d97b996fe3add555d60"
+  },
+  "recipes/photos/cbd70ae75f561645373e.webp": {
+    "path": "dishes/meat_dish/糖醋排骨/2.jpeg",
+    "sha256": "a7e1b5b7b9aba787abb515b7164a00d35f367e45ff3c0b06fd63c2ae0ecb9d37"
+  },
+  "recipes/photos/55d7e175612680903ac6.webp": {
+    "path": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.jpg",
+    "sha256": "72f0e233b65381e8d0bb0ba8613d98bf36019fe777160a6b92bca73405beff61"
+  },
+  "recipes/photos/ad313e701054676195df.webp": {
+    "path": "dishes/meat_dish/香煎五花肉/香煎五花肉.jpg",
+    "sha256": "708228514162bfa310d9e65513b58dc6aae0896af3aa44553198ec9a44833e15"
+  },
+  "recipes/photos/c970cf5acb47a8e7cf0b.webp": {
+    "path": "dishes/meat_dish/鱼香茄子/yxqz2.jpg",
+    "sha256": "4eece1170e0396c19f6312561a35f23eab625c7795dda0fcd32d345294cab7ad"
+  },
+  "recipes/photos/2e686ee82ef41e27fa04.webp": {
+    "path": "dishes/meat_dish/鱼香茄子/yxqz3.jpg",
+    "sha256": "dbe52c6b70c57eed5a7d622de85fae79aa5e67902190309f0302e069bb2d1521"
+  },
+  "recipes/photos/9799ef1b58b00fe227a2.webp": {
+    "path": "dishes/meat_dish/鱼香茄子/yxqz4.jpg",
+    "sha256": "85de602db2c128cc87cd389e9557a20e1e6717b76c4b8489a54455b2b3f51235"
+  },
+  "recipes/photos/7c100cad95d00f12cbf1.webp": {
+    "path": "dishes/meat_dish/鱼香茄子/yxqz5.jpg",
+    "sha256": "bec0ab613a1b5572d2698ebc00f7dc677483d1b5f83ddc32e21f55959447372a"
+  },
+  "recipes/photos/61496718a547f434a049.webp": {
+    "path": "dishes/meat_dish/鱼香茄子/yxqz6.jpg",
+    "sha256": "b76d040905e819ce76b68195b8cf469c290dac5547a66ea5455e43e5d012142e"
+  },
+  "recipes/photos/707aeeff87b3e53ea737.webp": {
+    "path": "dishes/meat_dish/鱼香茄子/yxqz7.jpg",
+    "sha256": "9187411b97ad978753903f0b17151ae00355494bb493ecdb41b53ba2c0e029e0"
+  },
+  "recipes/photos/435836a3f0759fc59213.webp": {
+    "path": "dishes/meat_dish/鱼香茄子/yxqz1.jpg",
+    "sha256": "8c23c7f1507e896be28577f8868a4e06f254cadc1fa8ada53cb7713325e15e26"
+  },
+  "recipes/photos/cc26e541e931101e7f77.webp": {
+    "path": "dishes/aquatic/白灼虾/白灼虾.webp",
+    "sha256": "ef0e4bf8085618be2bce82c90e548e8ebf88b6301e7b6a5b610279d6e588b2c6"
+  },
+  "recipes/photos/eee427a466a76305ea22.webp": {
+    "path": "dishes/aquatic/清蒸鲈鱼/改刀.jpg",
+    "sha256": "569d19018f3aca5ad48c39985af110941123fe90c8cbc941de78a78a6061d211"
+  },
+  "recipes/photos/40e1a1751cc54380926f.webp": {
+    "path": "dishes/aquatic/清蒸鲈鱼/摆盘.jpg",
+    "sha256": "36ed2f76c03b7aabe8293f0ee0ff5300d1f6c73949cb2ceac97c14d1083b6490"
+  },
+  "recipes/photos/915db145b738622eb90e.webp": {
+    "path": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.jpg",
+    "sha256": "2cc181a468a50468c0781f253e402b6362dc11aef379fa60efa74dab8f5de50e"
+  },
+  "recipes/photos/caebd7dd025dde9066f7.webp": {
+    "path": "dishes/vegetable_dish/包菜炒鸡蛋粉丝/1.jpg",
+    "sha256": "86e7645a2de4ed3660b0559a36569ebbc06bdc19f616a4c6371dcc0a207a585c"
+  },
+  "recipes/photos/d91a3e7e31df4c384e70.webp": {
+    "path": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.jpg",
+    "sha256": "4e1b0dbe1756c10c73e53361657afb6743e059ed163429aa915f4879760561c9"
+  },
+  "recipes/photos/b18225b11052496984d6.webp": {
+    "path": "dishes/vegetable_dish/干锅花菜/干锅花菜.jpg",
+    "sha256": "4e3460776bb261b19f396886a5967136662fa214bc7359d0037d0cb1c5b6f42c"
+  },
+  "recipes/photos/77b5a9840bdb75b6a69a.webp": {
+    "path": "dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆.JPG",
+    "sha256": "c79f39dd27619777ceafe87648a90c09041ca9677944ca523924f3164c54f5a7"
+  },
+  "recipes/photos/bfcac7573ef472025582.webp": {
+    "path": "dishes/vegetable_dish/洋葱炒鸡蛋/1.jpeg",
+    "sha256": "f71ae38c1cb1ef65a2fa5c1ff5cfebd38e75d2deeb2be63467913a0ac40b473c"
+  },
+  "recipes/photos/e1675a2d25193f618b74.webp": {
+    "path": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.jpeg",
+    "sha256": "051578ad9ff852f417ffe0ea47750ed43f8e9ffc5f90374185199bb44de93f74"
+  },
+  "recipes/photos/3f762d48abe1f89cbbcc.webp": {
+    "path": "dishes/vegetable_dish/小炒藕丁/小炒藕丁.jpg",
+    "sha256": "031bb88779fa0bce4384df1fffe92a79686c8ae7d80b7e265e7dc1c0cc0b33fb"
+  },
+  "recipes/photos/d41c3f577491c13d3fb0.webp": {
+    "path": "dishes/vegetable_dish/炒滑蛋/炒滑蛋.jpg",
+    "sha256": "b483fcbbc0dd65e7d8ed36bbcea129b680d2a3d2025c05dc738aee00f9d34b7a"
+  },
+  "recipes/photos/ea7001e0dd26ed702dfa.webp": {
+    "path": "dishes/meat_dish/荷兰豆炒腊肠/2.png",
+    "sha256": "3af3da44d6e3350f14e5185d1cf305dd2bee6230d8c3a7a97b583fe7236d4c3b"
+  },
+  "recipes/photos/44136709dc4f2e8eb165.webp": {
+    "path": "dishes/meat_dish/荷兰豆炒腊肠/1.png",
+    "sha256": "e5b934785467ee6cbe3f1dc32936db407e3bc95a8aa9b0f0e8484be2200e5785"
+  },
+  "recipes/photos/5deb6c8bfab1730c0005.webp": {
+    "path": "dishes/meat_dish/黑椒牛柳/黑椒牛柳.jpg",
+    "sha256": "09a5aa6c8881a63d15c3bbd46b91da781e7be776676982370ff41130940eaeca"
+  },
+  "recipes/photos/d99c253f7c936346a10e.webp": {
+    "path": "dishes/meat_dish/回锅肉/1.jpeg",
+    "sha256": "c96980b293c6153c56d843e1d6e34de537a984e5b20019997a02dc0b49b505d7"
+  },
+  "recipes/photos/4f360216725734a1f0e4.webp": {
+    "path": "dishes/meat_dish/回锅肉/2.jpeg",
+    "sha256": "4c7b11426ee0159333d6d3341cfca5c340d5973f98c777ac2ff7d4d79842e993"
+  },
+  "recipes/photos/699fddeb6daba9b625fb.webp": {
+    "path": "dishes/meat_dish/茭白炒肉/1.jpeg",
+    "sha256": "88badd63e75cab10828a8184843246c177d8ef4386945c1d06016e9c1c9fe154"
+  },
+  "recipes/photos/2794bb4f8bf06a1b7d0d.webp": {
+    "path": "dishes/meat_dish/茭白炒肉/2.jpeg",
+    "sha256": "fbdb08af59c65b3349bf494ced6e569cb16393071a79b60d563708479c85d858"
+  },
+  "recipes/photos/b6d196325bc994b55acc.webp": {
+    "path": "dishes/meat_dish/农家一碗香/农家一碗香成品.jpg",
+    "sha256": "317e83d70f130f862b715e99c4c47028137bc20fa123997f0fcd74d363a6a213"
+  },
+  "recipes/photos/e7614b851e959d424669.webp": {
+    "path": "dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.jpg",
+    "sha256": "8c300dd70cdcc5da6a5b0524455a016d12694fc0bbeb0864d969f0550bbe1310"
+  },
+  "recipes/photos/b5e945120be68a4d72ab.webp": {
+    "path": "dishes/meat_dish/小炒黄牛肉/小炒黄牛肉.jpg",
+    "sha256": "4d90665f4375764a8f68d48bd5dd13daaf8d62b0f071cab1378168a07e099e8b"
+  },
+  "recipes/photos/e64e8fc89df115f86a48.webp": {
+    "path": "dishes/vegetable_dish/手撕包菜/1.jpeg",
+    "sha256": "14f386b4e05912b21cb15bb7a1218e35c163a5c085d9eec4a375b4b1f36a2a38"
+  },
+  "recipes/photos/8d009296c9f43f8a0c82.webp": {
+    "path": "dishes/vegetable_dish/手撕包菜/2.jpeg",
+    "sha256": "bdb6b1e6888c9c8bf50cebb226f181fa08d364aecfc61730414c01c6c4ff18a9"
+  },
+  "recipes/photos/4262a055920f9588ad95.webp": {
+    "path": "dishes/vegetable_dish/手撕包菜/3.jpeg",
+    "sha256": "6cc700c744d274cf88030f26feefd41c8306252e3baf271b92df4a8989d1af62"
+  },
+  "recipes/photos/87d9980772551f2062dd.webp": {
+    "path": "dishes/vegetable_dish/手撕包菜/4.jpeg",
+    "sha256": "4fa34b5015d038ccff9df63b04da10318b2170ba8ea432d9be150bf5ec21bfb4"
+  },
+  "recipes/photos/61141de44c74ebce3193.webp": {
+    "path": "dishes/soup/勾芡香菇汤/1.jpeg",
+    "sha256": "f5fef52cede76db1d52cec20f6f4d2c9f29b46098b781c6faa9e2dd7f4ec7b77"
+  },
+  "recipes/photos/7e821782e04736fb72f0.webp": {
+    "path": "dishes/soup/勾芡香菇汤/2.jpeg",
+    "sha256": "2d1a1c929eaa35a4a04ea32763269c29817ecc0cd69e9f6257a31e6112ae5622"
+  },
+  "recipes/photos/db2ff29e8cc9ce84ab04.webp": {
+    "path": "dishes/soup/勾芡香菇汤/3.jpeg",
+    "sha256": "2066d4128966c21e557c1ef04e2f64d2b164f72e1bb3adbe034ed74795e38b27"
+  },
+  "recipes/photos/98c4c00aa54a7e025489.webp": {
+    "path": "dishes/soup/昂刺鱼豆腐汤/沙光鱼豆腐汤.jpg",
+    "sha256": "5742baa7751eccce771638ea97abb69b9e7dcd85bd5837313f998b47a1d32e41"
+  },
+  "recipes/photos/cc3cb4762a41966f3460.webp": {
+    "path": "dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤01.jpg",
+    "sha256": "c11ad70c9599326e7b0e55daeeac3e6679b9266205d94c6b40f042bff86af253"
+  },
+  "recipes/photos/f2d8971ea227d686314f.webp": {
+    "path": "dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤02.jpg",
+    "sha256": "4e85b9e5fb0503d1744d2f78fc35fb98c611b0e2ab4c341f56078032f63e6eea"
+  },
+  "recipes/photos/7f560db2c8878bbe83d1.webp": {
+    "path": "dishes/soup/玉米排骨汤/玉米排骨汤.jpeg",
+    "sha256": "f669cda4dacbb6d0f3a316770807bc51d3f32498c43faed26908c86a507f80b8"
+  },
+  "recipes/photos/7f21f7d8f7c5f22f8a39.webp": {
+    "path": "dishes/soup/陈皮排骨汤/陈皮排骨汤.jpg",
+    "sha256": "8856e9d1037954e6fc8a65cd0bfc41c29793f74e7499f287bf94f5d358103cd1"
+  },
+  "recipes/photos/1093cf074878cdf20b3e.webp": {
+    "path": "dishes/soup/羊肉汤/羊肉汤.jpg",
+    "sha256": "079b2889001d1eb8cebf989cf487056d12aeb491c5200ac6b1e2a34328a9f1e7"
+  },
+  "recipes/photos/2645d769873329f1aadc.webp": {
+    "path": "dishes/vegetable_dish/西红柿豆腐汤羹/1.jpeg",
+    "sha256": "7ba68aca843fd6c64d71354647ada5ca3941bd8c5c5f50dced30efa0b827a0e0"
+  }
+}

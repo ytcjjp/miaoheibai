@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="lucky.css">
   <link rel="stylesheet" href="surprise.css">
   <link rel="stylesheet" href="link-game.css">
+  <link rel="stylesheet" href="meal.css">
 </head>
 <body>
   <main id="home" class="page">
@@ -40,7 +41,7 @@
     <section class="section tools" aria-labelledby="tools-title">
       <div class="section-heading">
           <div><p class="section-kicker">陪你安排好每一刻</p><h2 id="tools-title">今天用什么</h2></div>
-        <span class="section-count" aria-hidden="true">08</span>
+        <span class="section-count" aria-hidden="true">09</span>
       </div>
       <button id="open-timer" class="tool-row" type="button">
         <span class="tool-icon" aria-hidden="true">
@@ -58,6 +59,7 @@
       <button class="tool-row lucky-entry" data-page="lucky" type="button"><span class="tool-icon"><img src="icons/paw-print.svg" alt=""></span><span class="tool-copy"><strong>每日幸运数字</strong><small>让小猫捎来一点好运</small></span><span class="arrow" aria-hidden="true">›</span></button>
       <button class="tool-row surprise-entry" data-page="surprise" type="button"><span class="tool-icon"><img src="surprises/box-lid.svg" alt=""></span><span class="tool-copy"><strong>猫咪拆盲盒</strong><small id="surprise-home-status">今天的小包裹待拆</small></span><span class="arrow" aria-hidden="true">›</span></button>
       <button class="tool-row link-entry" data-page="link-game" type="button"><span class="tool-icon"><img src="link-cats/cat-0.svg" alt=""></span><span class="tool-copy"><strong>猫猫连连看</strong><small>给可爱的猫猫找个同伴</small></span><span class="arrow" aria-hidden="true">›</span></button>
+      <button class="tool-row meal-entry" data-page="meal" type="button"><span class="tool-icon"><img src="icons/utensils.svg" alt=""></span><span class="tool-copy"><strong>今天吃什么</strong><small>一素一荤一小炒一汤</small></span><span class="arrow" aria-hidden="true">›</span></button>
     </section>
 
     <section id="home-agenda" class="section" hidden><button id="next-event-button" class="agenda-row" type="button"><img src="icons/calendar-days.svg" alt=""><span id="next-event-title"></span><strong id="next-event-time"></strong></button></section>
@@ -74,12 +76,6 @@
       </button>
     </section>
 
-    <section class="section recent" aria-labelledby="recent-title">
-      <div class="section-heading">
-        <div><p class="section-kicker">留下的小脚印</p><h2 id="recent-title">最近使用</h2></div>
-      </div>
-      <div id="recent-list" class="recent-list"></div>
-    </section>
     <footer class="footer"><svg class="footer-paw" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11c-2.1 0-3.2-2.1-2.7-3.8.5-1.7 2.1-1.9 3-.4L9 9.3c.6-.4 1.3-.6 2-.6s1.4.2 2 .6l1.7-2.5c.9-1.5 2.5-1.3 3 .4.5 1.7-.6 3.8-2.7 3.8 1.4 1.1 2.5 2.6 2.5 4.4 0 2.4-2.5 3.6-6.5 3.6s-6.5-1.2-6.5-3.6c0-1.8 1.1-3.3 2.5-4.4Z" fill="currentColor"/></svg> 喵黑白 <span>·</span> 每一刻都算数</footer>
   </main>
 
@@ -214,6 +210,31 @@
   </main>
   <div id="link-reset" class="sheet-backdrop" hidden><section class="editor-sheet" role="dialog" aria-modal="true" aria-labelledby="link-reset-heading"><div class="sheet-heading"><h2 id="link-reset-heading">换一盘猫猫？</h2></div><p class="link-reset-copy">当前这盘会重新开始。</p><div class="link-reset-actions"><button id="link-cancel-reset" class="secondary-button" type="button">继续本局</button><button id="link-confirm-reset" class="primary-button" type="button">重新开局</button></div></section></div>
 
+  <main id="meal-page" class="page" hidden>
+    <header class="timer-head"><button class="icon-button page-back" type="button" aria-label="返回首页" title="返回首页"><img src="icons/chevron-left.svg" alt=""></button><strong>今天吃什么</strong><button class="icon-button" data-page="cookbook" type="button" aria-label="菜谱大全" title="菜谱大全"><img src="icons/book-open.svg" alt=""></button></header>
+    <div class="feature-content meal-content">
+      <div class="meal-heading"><div><p id="meal-today"></p><h2>三菜一汤，刚刚好</h2><p>好好吃饭，也是今天的小幸福。</p></div><img src="link-cats/cat-2.svg" alt="陪你挑菜的橘猫"></div>
+      <div id="meal-grid" class="meal-grid" aria-busy="false"></div>
+      <div class="meal-actions"><button id="meal-draw" class="primary-button" type="button" aria-busy="false"><img src="icons/shuffle.svg" alt=""><b id="meal-draw-label">帮我选一桌</b></button></div>
+      <p id="meal-date" class="meal-date"></p><p id="meal-status" class="food-status" role="status"></p>
+      <button class="meal-book-link" data-page="cookbook" type="button"><img src="icons/book-open.svg" alt=""><span><strong>菜谱大全</strong><small id="meal-book-count"></small></span><img src="icons/chevron-right.svg" alt=""></button>
+    </div>
+  </main>
+  <main id="cookbook-page" class="page" hidden>
+    <header class="timer-head"><button class="icon-button page-back" type="button" aria-label="返回今天吃什么" title="返回今天吃什么"><img src="icons/chevron-left.svg" alt=""></button><strong>菜谱大全</strong><span class="head-spacer" aria-hidden="true"></span></header>
+    <div class="feature-content cookbook-content">
+      <div class="cookbook-heading"><div><h2>家里的好味道</h2><p id="cookbook-total"></p></div><button id="food-only-favorites" class="icon-button food-heart" type="button" aria-label="只看收藏" title="只看收藏" aria-pressed="false"><img src="icons/heart.svg" alt=""></button></div>
+      <div class="search-box"><img src="icons/search.svg" alt=""><input id="recipe-search" type="search" maxlength="100" placeholder="搜索菜名或食材" aria-label="搜索菜名或食材"><button id="recipe-clear-search" class="icon-button" type="button" aria-label="清除搜索" title="清除搜索"><img src="icons/x.svg" alt=""></button></div>
+      <div class="food-filters" role="group" aria-label="菜谱分类"><button type="button" data-food-category="all" aria-pressed="true">全部</button><button type="button" data-food-category="vegetable" aria-pressed="false">素菜</button><button type="button" data-food-category="meat" aria-pressed="false">荤菜</button><button type="button" data-food-category="stir" aria-pressed="false">小炒</button><button type="button" data-food-category="soup" aria-pressed="false">汤羹</button></div>
+      <p id="cookbook-summary" class="cookbook-summary" role="status"></p><div id="recipe-list" class="recipe-list"></div><p id="recipe-empty" class="recipe-empty" hidden></p>
+      <p class="food-source">菜谱选自开源的《程序员做饭指南》HowToCook。</p>
+    </div>
+  </main>
+  <main id="recipe-page" class="page" hidden>
+    <header class="timer-head"><button class="icon-button page-back" type="button" aria-label="返回菜谱列表或菜单" title="返回"><img src="icons/chevron-left.svg" alt=""></button><strong>家常菜谱</strong><button id="recipe-favorite" class="icon-button food-heart" type="button" aria-label="收藏菜谱" title="收藏菜谱" aria-pressed="false"><img src="icons/heart.svg" alt=""></button></header>
+    <div class="feature-content recipe-content"><h1 id="recipe-name" class="recipe-name"></h1><p id="recipe-meta" class="recipe-meta"></p><img id="recipe-cover" class="recipe-cover" src="link-cats/cat-2.svg" alt="" hidden><div id="recipe-sections"></div><p class="food-source">菜谱选自《程序员做饭指南》HowToCook。食材用量与做法沿用原菜谱，各道菜的参考份量不同。</p></div>
+  </main>
+
   <main id="cat-page" class="page cat-page" hidden>
     <header class="timer-head"><button class="icon-button page-back" aria-label="返回首页" title="返回首页"><img src="icons/chevron-left.svg" alt=""></button><strong>黑白猫伙伴</strong><button id="open-cat-settings" class="icon-button" aria-label="猫咪伙伴设置" title="猫咪伙伴设置"><img src="icons/settings-2.svg" alt=""></button></header>
     <div class="feature-content cat-content">
@@ -311,5 +332,8 @@
   <script src="vendor/javascript-astar/astar.js"></script>
   <script src="link-core.js"></script>
   <script src="link-game.js"></script>
+  <script src="recipes/data.js"></script>
+  <script src="meal-core.js"></script>
+  <script src="meal.js"></script>
 </body>
 </html>

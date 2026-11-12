@@ -58,15 +58,6 @@ button:focus-visible,input:focus-visible { outline:3px solid #e7a59a; outline-of
 .active-row span:nth-child(2) { font-size:13px; }
 .active-row strong { margin-left:auto; font-variant-numeric:tabular-nums; font-size:20px; white-space:nowrap; }
 .chevron { font-size:23px; opacity:.65; }
-.recent { padding-bottom:20px; }
-.recent-list { overflow:hidden; padding:0 15px; border:1px solid var(--line); border-radius:22px; background:#fff; }
-.empty-state { padding:20px 0; color:#a79793; font-size:13px; }
-.recent-item { display:flex; width:100%; min-height:60px; align-items:center; border:0; border-bottom:1px solid #f4ebe8; background:#fff; color:var(--ink); text-align:left; padding:0 2px; }
-.recent-item:last-child { border-bottom:0; }
-.recent-item .mini-clock { display:grid; place-items:center; width:32px; height:32px; border-radius:50%; color:var(--coral-dark); background:var(--coral-pale); font-size:19px; margin-right:11px; }
-.recent-item strong { font-size:14px; font-weight:680; }
-.recent-item small { color:var(--muted); margin-left:auto; font-size:11px; }
-.recent-item .chevron { color:#bdaba6; margin-left:10px; }
 .footer { max-width:700px; margin:0 auto; padding:21px 24px 34px; font-size:11px; color:#ad9c98; text-align:center; }
 .footer span { padding:0 4px; }
 .footer-paw { width:17px; height:17px; margin-right:4px; vertical-align:-3px; color:var(--coral); }

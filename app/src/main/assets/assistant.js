@@ -67,6 +67,7 @@
 
   window.showAppPage = function (id) {
     if (id !== 'link-game-page' && window.pauseLinkGame) window.pauseLinkGame();
+    if (id !== 'meal-page' && window.finishMealDraw) window.finishMealDraw();
     document.querySelectorAll('.page').forEach((page) => { page.hidden = page.id !== id; });
     window.scrollTo(0, 0);
   };
@@ -98,6 +99,12 @@
     } else if (page === 'link-game') {
       window.showAppPage('link-game-page');
       if (window.openLinkGame) window.openLinkGame();
+    } else if (page === 'meal') {
+      window.showAppPage('meal-page');
+      if (window.openMeal) window.openMeal();
+    } else if (page === 'cookbook') {
+      window.showAppPage('cookbook-page');
+      if (window.openCookbook) window.openCookbook();
     } else if (page === 'cat' || page === 'cat-settings') {
       window.showAppPage('cat-page');
       if (window.refreshCat) window.refreshCat();
@@ -106,6 +113,7 @@
     } else window.showAppPage('home');
   };
   window.assistantBack = function () {
+    if (window.mealBack && window.mealBack()) return true;
     if (window.linkGameBack && window.linkGameBack()) return true;
     if (window.surpriseBack && window.surpriseBack()) return true;
     if (window.catBack && window.catBack()) return true;

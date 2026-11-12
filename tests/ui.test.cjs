@@ -61,7 +61,7 @@ function mount(nativeBridge) {
   return {
     get: (id) => nodes.get(id), quick, window,
     advance(ms) { now += ms; tick(); },
-    recent: () => JSON.parse(saved.get('recent-durations') || '[]')
+    hasRecentHistory: () => saved.has('recent-durations')
   };
 }
 
@@ -72,7 +72,7 @@ test('quick countdown, pause, resume and finish', () => {
   app.quick[1].click();
   assert.equal(app.get('time-display').textContent, '01:30');
   assert.equal(app.get('running-controls').hidden, false);
-  assert.deepEqual(app.recent(), [90]);
+  assert.equal(app.hasRecentHistory(), false);
   app.advance(10_000);
   assert.equal(app.get('time-display').textContent, '01:20');
   app.get('pause-resume').click();
@@ -157,5 +157,5 @@ test('exact alarm permission returns to the pending countdown', () => {
   assert.equal(started, 180);
   assert.equal(app.get('input-error').hidden, true);
   assert.equal(app.get('time-display').textContent, '03:00');
-  assert.deepEqual(app.recent(), [180]);
+  assert.equal(app.hasRecentHistory(), false);
 });

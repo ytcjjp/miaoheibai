@@ -89,49 +89,6 @@
     return total > 0 && total <= MAX_SECONDS ? total : null;
   }
 
-  function recent() {
-    try { return JSON.parse(localStorage.getItem('recent-durations') || '[]'); }
-    catch (_) { return []; }
-  }
-
-  function saveRecent(seconds) {
-    localStorage.setItem('recent-durations', JSON.stringify(
-      [seconds, ...recent().filter((n) => n !== seconds)].slice(0, 5)));
-    renderRecent();
-  }
-
-  function renderRecent() {
-    const list = $('recent-list');
-    while (list.firstChild) list.removeChild(list.firstChild);
-    const entries = recent();
-    if (!entries.length) {
-      const empty = document.createElement('div');
-      empty.className = 'empty-state';
-      empty.textContent = '还没有使用记录';
-      list.appendChild(empty);
-      return;
-    }
-    entries.forEach((seconds) => {
-      const row = document.createElement('button');
-      row.type = 'button';
-      row.className = 'recent-item';
-      const icon = document.createElement('span');
-      icon.className = 'mini-clock';
-      icon.textContent = '◷';
-      const name = document.createElement('strong');
-      name.textContent = formatTime(seconds * 1000);
-      const label = document.createElement('small');
-      label.textContent = '再次计时';
-      const arrow = document.createElement('span');
-      arrow.className = 'chevron';
-      arrow.setAttribute('aria-hidden', 'true');
-      arrow.textContent = '›';
-      row.append(icon, name, label, arrow);
-      row.addEventListener('click', () => { showTimer(); begin(seconds); });
-      list.appendChild(row);
-    });
-  }
-
   function showToast(message) {
     const toast = $('toast');
     toast.textContent = message;
@@ -174,7 +131,7 @@
     $('input-error').hidden = true;
     const next = read('start', seconds);
     if (next.error === 'exact_alarm_permission') { pendingStart = seconds; requestPermission(); return; }
-    if (applyState(next)) { pendingStart = null; saveRecent(seconds); }
+    if (applyState(next)) pendingStart = null;
   }
 
   function render() {
@@ -205,10 +162,8 @@
     if (pendingStart != null) {
       const next = read('start', pendingStart);
       if (!next.error) {
-        const seconds = pendingStart;
         pendingStart = null;
         $('input-error').hidden = true;
-        saveRecent(seconds);
         applyState(next);
         return;
       }
@@ -238,7 +193,6 @@
   $('restart').addEventListener('click', () => begin(Math.round(timer.duration / 1000)));
   $('reset-timer').addEventListener('click', () => { pendingStart = null; applyState(read('cancel')); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) window.syncTimer(); });
-  renderRecent();
   window.syncTimer();
   setInterval(() => {
     if (timer.status === 'running') window.syncTimer();
