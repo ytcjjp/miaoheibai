@@ -1,0 +1,426 @@
+{
+  "covers": {
+    "炒青菜": {
+      "image": "recipes/photos/27742d0f1f57a94f6312.webp",
+      "note": ""
+    },
+    "炒杭白菜": {
+      "image": "recipes/photos/edc3a29a2c28070c97ab.webp",
+      "note": "叶菜成品参考图，品种和摆盘以实际用料为准。"
+    },
+    "炒土豆丝": {
+      "image": "recipes/photos/3acd021d4ea8b09c14fc.webp",
+      "note": "土豆丝成品参考图，配图为凉拌做法。"
+    },
+    "炒韭菜银牙": {
+      "image": "recipes/photos/16528ea3d5a7261308a5.webp",
+      "note": "绿豆芽成品参考图，韭菜用量和摆盘以文字做法为准。"
+    },
+    "炒冬瓜": {
+      "image": "recipes/photos/08608f3416610b4c6827.webp",
+      "note": "冬瓜家常菜参考图，配图为红烧做法。"
+    },
+    "炒茼蒿": {
+      "image": "recipes/photos/c240fbc0f1ceb99ba957.webp",
+      "note": "茼蒿成品参考图，配图为凉拌做法。"
+    },
+    "红烧鸡": {
+      "image": "recipes/photos/3b58b11c6e5a80abc925.webp",
+      "note": ""
+    },
+    "可乐鸡翅": {
+      "image": "recipes/photos/3ca823a5707ad2b6ca18.webp",
+      "note": ""
+    },
+    "红烧翅根": {
+      "image": "recipes/photos/3ca823a5707ad2b6ca18.webp",
+      "note": "鸡翅家常菜参考图，配图为可乐鸡翅；本菜用翅根。"
+    },
+    "红烧鱼": {
+      "image": "recipes/photos/42e67117965086c97ffd.webp",
+      "note": ""
+    },
+    "红烧排骨": {
+      "image": "recipes/photos/8cc3922dee5e305a5897.webp",
+      "note": "排骨成品参考图，配图为糖醋做法。"
+    },
+    "红烧鸭腿": {
+      "image": "recipes/photos/d33ac2cbc80af22d903a.webp",
+      "note": "鸭肉成品参考图，配图为卤鸭；本菜使用鸭腿。"
+    },
+    "红烧肉圆": {
+      "image": "recipes/photos/9211141a78fc33ed67a1.webp",
+      "note": ""
+    },
+    "杂烩汤": {
+      "image": "recipes/photos/de9ac7f1f2b509a61e76.webp",
+      "note": "丸子杂烩汤成品参考图，配菜以用料清单为准。"
+    },
+    "水煮肉片": {
+      "image": "recipes/photos/6afb44c7ad6a99885e31.webp",
+      "note": ""
+    },
+    "酸菜鱼": {
+      "image": "recipes/photos/f01f13d8b885ec76c2f8.webp",
+      "note": ""
+    },
+    "梅菜扣肉": {
+      "image": "recipes/photos/18a26df20f469d20d3e5.webp",
+      "note": ""
+    },
+    "青椒炒肉": {
+      "image": "recipes/photos/6119670da587b7646822.webp",
+      "note": ""
+    },
+    "香干炒肉": {
+      "image": "recipes/photos/e7614b851e959d424669.webp",
+      "note": "香干炒肉成品参考图，配图带芹菜，配菜可按用料清单调整。"
+    },
+    "芸豆肉丝": {
+      "image": "recipes/photos/77b5a9840bdb75b6a69a.webp",
+      "note": "四季豆炒肉参考图，配图为榄菜肉末做法；本菜将肉切丝。"
+    },
+    "土豆肉丝": {
+      "image": "recipes/photos/2e291552146660156c0c.webp",
+      "note": "土豆炒肉成品参考图，配图为土豆片做法；本菜切丝。"
+    },
+    "芹菜肉丝": {
+      "image": "recipes/photos/e7614b851e959d424669.webp",
+      "note": "芹菜炒肉成品参考图，配图带香干，配菜以用料清单为准。"
+    },
+    "炒螺蛳": {
+      "image": "recipes/photos/8af42646f13798513cea.webp",
+      "note": "炒螺成品参考图，螺的品种和调味以实际用料为准。"
+    },
+    "煎豆腐": {
+      "image": "recipes/photos/607be74f69b93f3cdcf5.webp",
+      "note": "煎豆腐成品参考图，配图带酱汁，调味以文字做法为准。"
+    },
+    "番茄蛋汤": {
+      "image": "recipes/photos/6857a5338e9c6d4b73be.webp",
+      "note": ""
+    },
+    "紫菜蛋汤": {
+      "image": "recipes/photos/d3afcecadd7ed05024e1.webp",
+      "note": "海藻蛋汤成品参考图，配图使用其他海藻；本菜用紫菜。"
+    },
+    "排骨藕汤": {
+      "image": "recipes/photos/d4ce3a40ce9844ebc3f7.webp",
+      "note": ""
+    },
+    "冬瓜排骨汤": {
+      "image": "recipes/photos/1c313f75ced5873ade3c.webp",
+      "note": "冬瓜汤成品参考图，配料以文字用料为准。"
+    },
+    "青菜豆腐汤": {
+      "image": "recipes/photos/079f5b7267c4216a7bbe.webp",
+      "note": "青菜豆腐汤参考图，配图用菠菜，也可按清单用小青菜。"
+    },
+    "青菜肉圆汤": {
+      "image": "recipes/photos/de9ac7f1f2b509a61e76.webp",
+      "note": "青菜肉圆汤参考图，配图带粉条，配料以用料清单为准。"
+    },
+    "萝卜豆腐汤": {
+      "image": "recipes/photos/b52acd459268ca7151ca.webp",
+      "note": "豆腐清汤参考图，配图带白菜；本菜搭配白萝卜。"
+    },
+    "鸡汤": {
+      "image": "recipes/photos/3ab2c419c884fb3ce12f.webp",
+      "note": ""
+    },
+    "鲫鱼汤": {
+      "image": "recipes/photos/98c4c00aa54a7e025489.webp",
+      "note": "鱼汤成品参考图，配图为昂刺鱼豆腐汤；本菜用鲫鱼。"
+    }
+  },
+  "sources": {
+    "recipes/photos/27742d0f1f57a94f6312.webp": {
+      "author": "Ralff Nestor Nacor",
+      "title": "File:Stir Fried Bok Choy, Aug 2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Stir_Fried_Bok_Choy,_Aug_2025.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Stir_Fried_Bok_Choy%2C_Aug_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "fa13e11f1177604849dc90be258c9be225fee7cf8a32999137051335e5a9bbbc"
+    },
+    "recipes/photos/edc3a29a2c28070c97ab.webp": {
+      "author": "Tianmu peter",
+      "title": "File:百家班活蝦連鎖店-炒青菜 - panoramio.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BE%E5%AE%B6%E7%8F%AD%E6%B4%BB%E8%9D%A6%E9%80%A3%E9%8E%96%E5%BA%97-%E7%82%92%E9%9D%92%E8%8F%9C_-_panoramio.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E7%99%BE%E5%AE%B6%E7%8F%AD%E6%B4%BB%E8%9D%A6%E9%80%A3%E9%8E%96%E5%BA%97-%E7%82%92%E9%9D%92%E8%8F%9C_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "9defc3d551c129e41cb901e92045328e5502c6bbf6d2576dfbfb15f126b38985"
+    },
+    "recipes/photos/3acd021d4ea8b09c14fc.webp": {
+      "author": "lazy fri13th",
+      "title": "File:Liang ban tu dou si.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Liang_ban_tu_dou_si.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Liang_ban_tu_dou_si.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "0d77a184534049082866cd19dc38a15d225867c774c26d1205d4848cc228a5eb"
+    },
+    "recipes/photos/16528ea3d5a7261308a5.webp": {
+      "author": "Michelle Tribe",
+      "title": "File:Korean cuisine-Sukjunamul-01.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Sukjunamul-01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Korean_cuisine-Sukjunamul-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "cb5228f4d2c9c5eea57a7da3d7b0651ef7f4ed074827dadeb0bc98a65aee6055"
+    },
+    "recipes/photos/08608f3416610b4c6827.webp": {
+      "path": "dishes/vegetable_dish/红烧冬瓜/2.jpeg",
+      "sha256": "97542f25fa22879f4abfd29b87a62e9d21b504a30ee14d097218c4d927869aaf"
+    },
+    "recipes/photos/c240fbc0f1ceb99ba957.webp": {
+      "author": "행복한 초록개구리",
+      "title": "File:Ssukgat-namul.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ssukgat-namul.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ssukgat-namul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "1335bb28b8a624407505b7d3be48f3486233dbb4abcd9382717137026fbef4e5"
+    },
+    "recipes/photos/3b58b11c6e5a80abc925.webp": {
+      "author": "ZZArch",
+      "title": "File:Braised chicken.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Braised_chicken.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Braised_chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "9af6e0e7e507e9b6901fc4329218c11ecf3821bf79c309c0d0354af1a36b1745"
+    },
+    "recipes/photos/3ca823a5707ad2b6ca18.webp": {
+      "author": "Wuzhiya",
+      "title": "File:可乐鸡翅.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "860abce188d49695296d566a77de6275b6f52f53dee6d6d18c615557daa20c67"
+    },
+    "recipes/photos/42e67117965086c97ffd.webp": {
+      "author": "Huaying1988",
+      "title": "File:中国红烧鱼.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E7%BA%A2%E7%83%A7%E9%B1%BC.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E4%B8%AD%E5%9B%BD%E7%BA%A2%E7%83%A7%E9%B1%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "0ca6a8a57a89dc4cdf66fdb608adbbd1c2c2d3af8f3e2a68aa55194804b6ac0b"
+    },
+    "recipes/photos/8cc3922dee5e305a5897.webp": {
+      "path": "dishes/meat_dish/糖醋排骨/1.jpeg",
+      "sha256": "dfad915428d6646d777fb05381c1fb0a375dfd2d610e7d97b996fe3add555d60"
+    },
+    "recipes/photos/d33ac2cbc80af22d903a.webp": {
+      "author": "Chensiyuan",
+      "title": "File:Braised duck teochew.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Braised_duck_teochew.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Braised_duck_teochew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "8682119545acd07d16c7b7d1d847c29a17fb9031dab9c4b0924b8cd55b8dc643"
+    },
+    "recipes/photos/9211141a78fc33ed67a1.webp": {
+      "author": "MCB (Michael C. Berch)",
+      "title": "File:Lions-head-MCB.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lions-head-MCB.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Lions-head-MCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "deda3764cf803febbcf0e25b59f92b453d12ee466e77d9f676a14833afe02495"
+    },
+    "recipes/photos/de9ac7f1f2b509a61e76.webp": {
+      "author": "Kun Bao",
+      "title": "File:白菜粉条丸子汤 Cabbage vermicelli meatball soup-Col sopa de albóndigas vermicelli (14703418288).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E8%8F%9C%E7%B2%89%E6%9D%A1%E4%B8%B8%E5%AD%90%E6%B1%A4_Cabbage_vermicelli_meatball_soup-Col_sopa_de_alb%C3%B3ndigas_vermicelli_(14703418288).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E7%99%BD%E8%8F%9C%E7%B2%89%E6%9D%A1%E4%B8%B8%E5%AD%90%E6%B1%A4_Cabbage_vermicelli_meatball_soup-Col_sopa_de_alb%C3%B3ndigas_vermicelli_%2814703418288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "1dd0a896aee7e8a5fc652cb653fda5e4759025023d9aee7b253313a5b3550105"
+    },
+    "recipes/photos/6afb44c7ad6a99885e31.webp": {
+      "author": "N509FZ",
+      "title": "File:Shuizhu Roupian at Daqian Restaurant, Dachenglu (20260126131330).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shuizhu_Roupian_at_Daqian_Restaurant,_Dachenglu_(20260126131330).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Shuizhu_Roupian_at_Daqian_Restaurant%2C_Dachenglu_%2820260126131330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "1a24e1e309a5885f24c62db38c6ea696473dfc2623618c01bb6678b0753c23e3"
+    },
+    "recipes/photos/f01f13d8b885ec76c2f8.webp": {
+      "author": "Pauloleong2002",
+      "title": "File:酸菜魚.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%85%B8%E8%8F%9C%E9%AD%9A.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%E9%85%B8%E8%8F%9C%E9%AD%9A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "760798e2304324815b44860b6c84ba1a2ee6a4e419fea4bdd464a7a5a2ab7386"
+    },
+    "recipes/photos/18a26df20f469d20d3e5.webp": {
+      "author": "bryan... from Taipei, Taiwan",
+      "title": "File:Food 梅干扣肉, 叁和院, 參和院, 台灣風格飲食, 台北 (14645873828).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Food_%E6%A2%85%E5%B9%B2%E6%89%A3%E8%82%89,_%E5%8F%81%E5%92%8C%E9%99%A2,_%E5%8F%83%E5%92%8C%E9%99%A2,_%E5%8F%B0%E7%81%A3%E9%A2%A8%E6%A0%BC%E9%A3%B2%E9%A3%9F,_%E5%8F%B0%E5%8C%97_(14645873828).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Food_%E6%A2%85%E5%B9%B2%E6%89%A3%E8%82%89%2C_%E5%8F%81%E5%92%8C%E9%99%A2%2C_%E5%8F%83%E5%92%8C%E9%99%A2%2C_%E5%8F%B0%E7%81%A3%E9%A2%A8%E6%A0%BC%E9%A3%B2%E9%A3%9F%2C_%E5%8F%B0%E5%8C%97_%2814645873828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "39f2ca25893a2aab478cc8a69a9489abb5b1540e369db42f628371370680d539"
+    },
+    "recipes/photos/6119670da587b7646822.webp": {
+      "author": "Huangdan2060",
+      "title": "File:Fried Pork with Pepper 20210630.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fried_Pork_with_Pepper_20210630.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Fried_Pork_with_Pepper_20210630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "1afdb0a9f715fb5e3e20ae3bae00d811de08ec13be4f7a52a24e6e4e94f203ca"
+    },
+    "recipes/photos/e7614b851e959d424669.webp": {
+      "path": "dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.jpg",
+      "sha256": "8c300dd70cdcc5da6a5b0524455a016d12694fc0bbeb0864d969f0550bbe1310"
+    },
+    "recipes/photos/77b5a9840bdb75b6a69a.webp": {
+      "path": "dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆.JPG",
+      "sha256": "c79f39dd27619777ceafe87648a90c09041ca9677944ca523924f3164c54f5a7"
+    },
+    "recipes/photos/2e291552146660156c0c.webp": {
+      "path": "dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.jpg",
+      "sha256": "7df1e5acc34ba840e08b3fd93db337f3450f2ce5a296b0bc31b6fae8599a1e3a"
+    },
+    "recipes/photos/8af42646f13798513cea.webp": {
+      "author": "Phương Huy (thảo luận)",
+      "title": "File:Món ốc xào ở quán Ốc La Cà.JPG",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_%E1%BB%91c_x%C3%A0o_%E1%BB%9F_qu%C3%A1n_%E1%BB%90c_La_C%C3%A0.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/M%C3%B3n_%E1%BB%91c_x%C3%A0o_%E1%BB%9F_qu%C3%A1n_%E1%BB%90c_La_C%C3%A0.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "6a44e44effb5d922faf93424c1fb9e06927c7e657ad1b84c971ebc5529ed7dd1"
+    },
+    "recipes/photos/607be74f69b93f3cdcf5.webp": {
+      "author": "세미짱",
+      "title": "File:Dubu-jorim.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dubu-jorim.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Dubu-jorim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "b9c54224e89a7fa52b86a6feb0e9b5f0343a8444a01240921c44a779bb8f89ae"
+    },
+    "recipes/photos/6857a5338e9c6d4b73be.webp": {
+      "author": "NNU-10-HanRongrong",
+      "title": "File:Tomato and egg soup.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tomato_and_egg_soup.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Tomato_and_egg_soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "8347dd6452d81d4fec73bcc1caede4f360453ea5050c5b1cfc6327f7c9731ef4"
+    },
+    "recipes/photos/d3afcecadd7ed05024e1.webp": {
+      "author": "향긋한 커피매니아",
+      "title": "File:Maesaengi-dalgyal-tang.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Maesaengi-dalgyal-tang.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Maesaengi-dalgyal-tang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "1349da1137f025f03de44985e9958e1725ad89388b6013ea0a7093568bf84cc6"
+    },
+    "recipes/photos/d4ce3a40ce9844ebc3f7.webp": {
+      "author": "Zheng Zhou",
+      "title": "File:Lotus Root Soup.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lotus_Root_Soup.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Lotus_Root_Soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "deb691c8575859e63784b0a2e2f556774bda0c43b33e4440265856b80bf19762"
+    },
+    "recipes/photos/1c313f75ced5873ade3c.webp": {
+      "author": "Kent Wang from (optional)",
+      "title": "File:WintermelonSoup.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:WintermelonSoup.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/WintermelonSoup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "92b00a11990fc50cb6170769244a39941781c2dc51313575cf67bf7362255447"
+    },
+    "recipes/photos/079f5b7267c4216a7bbe.webp": {
+      "author": "NeoBatfreak",
+      "title": "File:Spinach Tofu Soup - 菠菜豆腐湯 (Emerald & White Jade Soup - 翡翠白玉湯).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Spinach_Tofu_Soup_-_%E8%8F%A0%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF_(Emerald_%26_White_Jade_Soup_-_%E7%BF%A1%E7%BF%A0%E7%99%BD%E7%8E%89%E6%B9%AF).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Spinach_Tofu_Soup_-_%E8%8F%A0%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF_%28Emerald_%26_White_Jade_Soup_-_%E7%BF%A1%E7%BF%A0%E7%99%BD%E7%8E%89%E6%B9%AF%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "e7584e8fdc7ce30b52e66ef8611fd3becf26c3e2080858f906b13f4c6be27200"
+    },
+    "recipes/photos/b52acd459268ca7151ca.webp": {
+      "author": "NeoBatfreak",
+      "title": "File:Napa Cabbage & Tofu soup (白菜豆腐湯).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Napa_Cabbage_%26_Tofu_soup_(%E7%99%BD%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Napa_Cabbage_%26_Tofu_soup_%28%E7%99%BD%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "bf9ceccd93a0684cbc68d3ca9246d23afdd97d5c22d640ac5d20fa2e7ea80d56"
+    },
+    "recipes/photos/3ab2c419c884fb3ce12f.webp": {
+      "author": "pelican from Tokyo, Japan",
+      "title": "File:Chinese chicken soup (2114274521).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chinese_chicken_soup_(2114274521).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Chinese_chicken_soup_%282114274521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changed": "Resized and converted to WebP",
+      "kind": "commons",
+      "sha256": "fa228eb973d64c4627c5a7693bba8a249fd38199f37d53ad82c13a45c8d8944b"
+    },
+    "recipes/photos/98c4c00aa54a7e025489.webp": {
+      "path": "dishes/soup/昂刺鱼豆腐汤/沙光鱼豆腐汤.jpg",
+      "sha256": "5742baa7751eccce771638ea97abb69b9e7dcd85bd5837313f998b47a1d32e41"
+    }
+  }
+}

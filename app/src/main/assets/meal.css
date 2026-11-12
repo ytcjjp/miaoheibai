@@ -47,6 +47,8 @@
 .recipe-row-copy small { display:block; margin-top:6px; color:var(--muted); font-size:11px; line-height:1.6; }
 .recipe-empty { margin:40px 0; text-align:center; color:var(--muted); font-size:14px; }
 .food-source { margin:26px 0 0; font-size:11px; line-height:1.8; color:var(--muted); overflow-wrap:anywhere; }
+.recipe-credits p { white-space:pre-line; overflow-wrap:anywhere; }.recipe-credits summary { cursor:pointer; min-height:40px; padding:10px 0; }
+#recipe-image-note:empty { display:none; }
 .recipe-content { max-width:740px; }
 .recipe-name { margin:0 0 8px; font-size:25px; line-height:1.5; overflow-wrap:anywhere; }
 .recipe-meta { color:var(--mint-dark); font-size:12px; margin:0 0 20px; }

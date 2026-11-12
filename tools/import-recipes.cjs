@@ -6,6 +6,7 @@ const { execFileSync } = require('node:child_process');
 const { pathToFileURL } = require('node:url');
 const sharp = require('sharp');
 const selection = require('./recipe-selection.json');
+const home = require('./home-recipes.json');
 const root = path.resolve(__dirname, '..');
 const checkout = path.resolve(root, process.argv.slice(2).find(arg => !arg.startsWith('--')) || '.toolchain/howtocook-source');
 const output = path.join(root, 'app/src/main/assets/recipes');
@@ -52,7 +53,7 @@ function textOf(value) {
 async function main() {
   if (git('rev-parse', 'HEAD') !== selection.commit) throw new Error('Checkout must match pinned cookbook commit');
   const { lexer } = await import(pathToFileURL(require.resolve('marked')));
-  const recipes = [];
+  const recipes = [], categoryChanges = {};
   for (const [category, names] of Object.entries(selection.groups)) for (const name of names) {
     const matches = files.filter(file => file.startsWith('dishes/') && file.endsWith('/' + name + '.md'));
     if (matches.length !== 1) throw new Error('Recipe must have one source: ' + name + ' (' + matches.length + ')');
@@ -72,9 +73,11 @@ async function main() {
     const image = selection.covers[name] ? photo(selection.covers[name], file, name).image : topPhotos.length ? topPhotos[0].image : null;
     if (!image) throw new Error('Every recipe needs a dish cover: ' + name);
     const stars = markdown.match(/预估烹饪难度：([★]+)/);
-    recipes.push({ id: hash(file).slice(0, 16), name, category, ingredients, difficulty: stars ? stars[1].length : null,
+    const update = home.updates[name] || {}, id = hash(file).slice(0, 16);
+    if (update.category && update.category !== category) categoryChanges[id] = { from: category, to: update.category };
+    recipes.push({ id, name, category, ingredients, difficulty: stars ? stars[1].length : null,
       image, source: repository + '/blob/' + selection.commit + '/' + file.split('/').map(encodeURIComponent).join('/'),
-      sections: imported });
+      sourceName: 'HowToCook《程序员做饭指南》', sections: imported, ...update });
   }
   fs.writeFileSync(path.join(root, '.toolchain/recipe-catalog.json'), JSON.stringify({ recipes, photos: Object.fromEntries(photos) }, null, 2));
   console.log('Selected ' + recipes.length + ' recipes; ' + recipes.filter(recipe => recipe.image).length + ' have cover photos, with ' + photos.size + ' images in total.');
@@ -92,14 +95,27 @@ async function main() {
     downloaded++;
     if (downloaded % 10 === 0) console.log('Prepared ' + downloaded + ' recipe photos.');
   }
-  const data = { version: 1, source: { repository, commit: selection.commit, license: 'Unlicense' }, recipes };
+  const homePhotos = JSON.parse(fs.readFileSync(path.join(__dirname, 'home-recipe-photos.json'), 'utf8'));
+  for (const recipe of home.recipes) {
+    const cover = homePhotos.covers[recipe.name];
+    if (!cover || !fs.existsSync(path.join(root, 'app/src/main/assets', cover.image))) throw new Error('Missing dish photo: ' + recipe.name);
+    const list = values => ({ kind: 'list', ordered: false, start: 1, items: values.map(text => [{ kind: 'text', text }]) });
+    recipes.push({ id: hash('miaoheibai/home/' + recipe.name).slice(0, 16), name: recipe.name, category: recipe.category,
+      aliases: recipe.aliases || [], ingredients: recipe.ingredients.join(' '), difficulty: null,
+      image: cover.image, imageNote: cover.note || '', source: null, sourceName: '喵黑白家常做法整理', sourceKind: 'home',
+      sections: [ { title: '必备原料和用量（' + home.servings + '人份）', blocks: [list(recipe.ingredients)] },
+        { title: '操作', blocks: [{ ...list(recipe.steps), ordered: true }] },
+        { title: '附加内容', blocks: [list(recipe.tips)] } ] });
+  }
+  const data = { version: 1, categoryChanges, source: { repository, commit: selection.commit, license: 'Unlicense' }, recipes };
   fs.writeFileSync(path.join(output, 'data.js'), '(function(root,data){if(typeof module!=="undefined"&&module.exports)module.exports=data;else root.RecipeData=data;})(typeof window!=="undefined"?window:this,' + JSON.stringify(data, null, 2) + ');\n');
   fs.copyFileSync(path.join(checkout, 'LICENSE'), path.join(output, 'LICENSE'));
-  fs.writeFileSync(path.join(output, 'photo-sources.json'), JSON.stringify(Object.fromEntries([...photos].map(([file, image]) => [image, { path: file, sha256: hash(fs.readFileSync(path.join(root, 'app/src/main/assets', image))) }])), null, 2) + '\n');
-  const used = new Set([...photos.values()].map(image => path.basename(image)));
+  const photoSources = { ...Object.fromEntries([...photos].map(([file, image]) => [image, { path: file, sha256: hash(fs.readFileSync(path.join(root, 'app/src/main/assets', image))) }])), ...homePhotos.sources };
+  fs.writeFileSync(path.join(output, 'photo-sources.json'), JSON.stringify(photoSources, null, 2) + '\n');
+  const used = new Set(Object.keys(photoSources).map(image => path.basename(image)));
   for (const file of fs.readdirSync(path.join(output, 'photos'))) {
     if (/^[a-f0-9]{20}\.webp$/.test(file) && !used.has(file)) fs.unlinkSync(path.join(output, 'photos', file));
   }
-  console.log('Imported ' + recipes.length + ' recipes, ' + photos.size + ' offline photos: ' + JSON.stringify(Object.fromEntries(Object.keys(selection.groups).map(category => [category, recipes.filter(recipe => recipe.category === category).length]))));
+  console.log('Imported ' + recipes.length + ' recipes, ' + Object.keys(photoSources).length + ' offline photos: ' + JSON.stringify(Object.fromEntries(Object.keys(selection.groups).map(category => [category, recipes.filter(recipe => recipe.category === category).length]))));
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

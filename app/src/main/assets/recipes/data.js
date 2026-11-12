@@ -1,5 +1,11 @@
 (function(root,data){if(typeof module!=="undefined"&&module.exports)module.exports=data;else root.RecipeData=data;})(typeof window!=="undefined"?window:this,{
   "version": 1,
+  "categoryChanges": {
+    "f727a804d3184577": {
+      "from": "meat",
+      "to": "stir"
+    }
+  },
   "source": {
     "repository": "https://github.com/Anduin2017/HowToCook",
     "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
@@ -14,6 +20,7 @@
       "difficulty": 2,
       "image": "recipes/photos/785ae6391170683e4467.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%99%BD%E7%81%BC%E8%8F%9C%E5%BF%83/%E7%99%BD%E7%81%BC%E8%8F%9C%E5%BF%83.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -208,6 +215,7 @@
       "difficulty": 3,
       "image": "recipes/photos/68f3bb05b78116eea6ef.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%9C%B0%E4%B8%89%E9%B2%9C/%E5%9C%B0%E4%B8%89%E9%B2%9C.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -529,6 +537,7 @@
       "difficulty": 3,
       "image": "recipes/photos/b76b1cd9b4f8a3ccf446.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -840,6 +849,7 @@
       "difficulty": 3,
       "image": "recipes/photos/08608f3416610b4c6827.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -1073,6 +1083,7 @@
       "difficulty": 3,
       "image": "recipes/photos/2f41f8fb1dcf29dcde3f.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -1272,6 +1283,7 @@
       "difficulty": 2,
       "image": "recipes/photos/232b64be5df089e83156.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -1541,6 +1553,7 @@
       "difficulty": 2,
       "image": "recipes/photos/2f1bf4ee3e682be9563f.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -1741,12 +1754,13 @@
     },
     {
       "id": "a1b0c1fdfc06567c",
-      "name": "蒜蓉空心菜",
+      "name": "炒空心菜",
       "category": "vegetable",
       "ingredients": "空心菜 蒜末 盐 生抽 筷子 铲子",
       "difficulty": 2,
       "image": "recipes/photos/9c2a0aa2f4aa909033c2.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -1931,6 +1945,9 @@
             }
           ]
         }
+      ],
+      "aliases": [
+        "蒜蓉空心菜"
       ]
     },
     {
@@ -1941,6 +1958,7 @@
       "difficulty": 2,
       "image": "recipes/photos/a9209e6ba07406a3e724.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%B3%96%E6%8B%8C%E8%A5%BF%E7%BA%A2%E6%9F%BF/%E7%B3%96%E6%8B%8C%E8%A5%BF%E7%BA%A2%E6%9F%BF.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -2083,6 +2101,7 @@
       "difficulty": 4,
       "image": "recipes/photos/9dbd9917b83f1246c99c.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%86%AC%E7%93%9C%E9%85%BF%E8%82%89/%E5%86%AC%E7%93%9C%E9%85%BF%E8%82%89.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -2397,11 +2416,12 @@
     {
       "id": "f727a804d3184577",
       "name": "宫保鸡丁",
-      "category": "meat",
+      "category": "stir",
       "ingredients": "手枪腿（或者鸡胸脯肉） 大葱 干辣椒（或者二荆条） 熟花生 生抽酱油 香醋 白糖 料酒 盐 鸡精 淀粉 植物油 芝麻油 可选原料 油泼辣子 莴笋 生花生 豆瓣酱",
       "difficulty": 4,
       "image": "recipes/photos/4e353cf701a51f48325b.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -2882,12 +2902,13 @@
     },
     {
       "id": "0eb9f4426ab5d8da",
-      "name": "简易红烧肉",
+      "name": "红烧肉",
       "category": "meat",
       "ingredients": "注：如果有可能，请尽量把刀磨的锋利一些。 主料：大肉、鸡蛋（可选）、豆皮（可选） 辅料：生姜、冰糖、生抽、老抽、料酒、香叶、八角、盐、水、葱（记得要开水）",
       "difficulty": 3,
       "image": "recipes/photos/ff34d192e2fd572f2c74.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E8%82%89/%E7%AE%80%E6%98%93%E7%BA%A2%E7%83%A7%E8%82%89.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -3202,6 +3223,9 @@
           "title": "附加内容",
           "blocks": []
         }
+      ],
+      "aliases": [
+        "简易红烧肉"
       ]
     },
     {
@@ -3212,6 +3236,7 @@
       "difficulty": 4,
       "image": "recipes/photos/b7b76fe99ce98b951e43.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -3463,6 +3488,7 @@
       "difficulty": 4,
       "image": "recipes/photos/ceba3e2a1d3086b9c839.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%92%96%E5%96%B1%E8%82%A5%E7%89%9B/%E5%92%96%E5%96%B1%E8%82%A5%E7%89%9B.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -3674,6 +3700,7 @@
       "difficulty": 3,
       "image": "recipes/photos/eab2c07d114e8eaf50a2.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%8F%A3%E6%B0%B4%E9%B8%A1/%E5%8F%A3%E6%B0%B4%E9%B8%A1.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -3965,6 +3992,7 @@
       "difficulty": 3,
       "image": "recipes/photos/6348f6e5b8a901ee699e.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -4238,6 +4266,7 @@
       "difficulty": 3,
       "image": "recipes/photos/270ae06c5c6760527a62.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -4507,6 +4536,7 @@
       "difficulty": 4,
       "image": "recipes/photos/8cc3922dee5e305a5897.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -4780,6 +4810,7 @@
       "difficulty": 3,
       "image": "recipes/photos/55d7e175612680903ac6.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -5048,6 +5079,7 @@
       "difficulty": 3,
       "image": "recipes/photos/ad313e701054676195df.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E7%85%8E%E4%BA%94%E8%8A%B1%E8%82%89/%E9%A6%99%E7%85%8E%E4%BA%94%E8%8A%B1%E8%82%89.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -5193,6 +5225,7 @@
       "difficulty": 3,
       "image": "recipes/photos/435836a3f0759fc59213.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%B1%BC%E9%A6%99%E8%8C%84%E5%AD%90/%E9%B1%BC%E9%A6%99%E8%8C%84%E5%AD%90.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -5466,6 +5499,7 @@
       "difficulty": 2,
       "image": "recipes/photos/cc26e541e931101e7f77.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -5757,6 +5791,7 @@
       "difficulty": 3,
       "image": "recipes/photos/915db145b738622eb90e.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -6027,6 +6062,7 @@
       "difficulty": 3,
       "image": "recipes/photos/caebd7dd025dde9066f7.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -6237,6 +6273,7 @@
       "difficulty": 2,
       "image": "recipes/photos/d91a3e7e31df4c384e70.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -6388,6 +6425,7 @@
       "difficulty": 3,
       "image": "recipes/photos/b18225b11052496984d6.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -6593,6 +6631,7 @@
       "difficulty": 3,
       "image": "recipes/photos/77b5a9840bdb75b6a69a.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%A6%84%E8%8F%9C%E8%82%89%E6%9C%AB%E5%9B%9B%E5%AD%A3%E8%B1%86/%E6%A6%84%E8%8F%9C%E8%82%89%E6%9C%AB%E5%9B%9B%E5%AD%A3%E8%B1%86.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -6770,6 +6809,7 @@
       "difficulty": 2,
       "image": "recipes/photos/bfcac7573ef472025582.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%B4%8B%E8%91%B1%E7%82%92%E9%B8%A1%E8%9B%8B/%E6%B4%8B%E8%91%B1%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -6920,6 +6960,7 @@
       "difficulty": 2,
       "image": "recipes/photos/e1675a2d25193f618b74.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -7089,6 +7130,7 @@
       "difficulty": 3,
       "image": "recipes/photos/3f762d48abe1f89cbbcc.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%B0%8F%E7%82%92%E8%97%95%E4%B8%81/%E5%B0%8F%E7%82%92%E8%97%95%E4%B8%81.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -7306,6 +7348,7 @@
       "difficulty": 1,
       "image": "recipes/photos/d41c3f577491c13d3fb0.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%82%92%E6%BB%91%E8%9B%8B/%E7%82%92%E6%BB%91%E8%9B%8B.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -7452,6 +7495,7 @@
       "difficulty": 2,
       "image": "recipes/photos/44136709dc4f2e8eb165.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%8D%B7%E5%85%B0%E8%B1%86%E7%82%92%E8%85%8A%E8%82%A0/%E8%8D%B7%E5%85%B0%E8%B1%86%E7%82%92%E8%85%8A%E8%82%A0.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -7620,6 +7664,7 @@
       "difficulty": 4,
       "image": "recipes/photos/5deb6c8bfab1730c0005.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -7841,6 +7886,7 @@
       "difficulty": 4,
       "image": "recipes/photos/4f360216725734a1f0e4.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%9B%9E%E9%94%85%E8%82%89/%E5%9B%9E%E9%94%85%E8%82%89.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -8264,6 +8310,7 @@
       "difficulty": 3,
       "image": "recipes/photos/2794bb4f8bf06a1b7d0d.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%8C%AD%E7%99%BD%E7%82%92%E8%82%89/%E8%8C%AD%E7%99%BD%E7%82%92%E8%82%89.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -8508,6 +8555,7 @@
       "difficulty": 3,
       "image": "recipes/photos/b6d196325bc994b55acc.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%86%9C%E5%AE%B6%E4%B8%80%E7%A2%97%E9%A6%99/%E5%86%9C%E5%AE%B6%E4%B8%80%E7%A2%97%E9%A6%99.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -8721,6 +8769,7 @@
       "difficulty": 3,
       "image": "recipes/photos/e7614b851e959d424669.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -9004,6 +9053,7 @@
       "difficulty": 4,
       "image": "recipes/photos/b5e945120be68a4d72ab.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B0%8F%E7%82%92%E9%BB%84%E7%89%9B%E8%82%89/%E5%B0%8F%E7%82%92%E9%BB%84%E7%89%9B%E8%82%89.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -9199,6 +9249,7 @@
       "difficulty": 3,
       "image": "recipes/photos/87d9980772551f2062dd.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -9492,6 +9543,7 @@
       "difficulty": 3,
       "image": "recipes/photos/db2ff29e8cc9ce84ab04.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -9676,6 +9728,7 @@
       "difficulty": 3,
       "image": "recipes/photos/98c4c00aa54a7e025489.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A4/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A4.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -9872,6 +9925,7 @@
       "difficulty": 3,
       "image": "recipes/photos/7f560db2c8878bbe83d1.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -10144,6 +10198,7 @@
       "difficulty": 3,
       "image": "recipes/photos/7f21f7d8f7c5f22f8a39.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E9%99%88%E7%9A%AE%E6%8E%92%E9%AA%A8%E6%B1%A4/%E9%99%88%E7%9A%AE%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -10357,6 +10412,7 @@
       "difficulty": 3,
       "image": "recipes/photos/1093cf074878cdf20b3e.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%BE%8A%E8%82%89%E6%B1%A4/%E7%BE%8A%E8%82%89%E6%B1%A4.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -10576,6 +10632,7 @@
       "difficulty": 2,
       "image": "recipes/photos/2645d769873329f1aadc.webp",
       "source": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9.md",
+      "sourceName": "HowToCook《程序员做饭指南》",
       "sections": [
         {
           "title": "必备原料和工具",
@@ -10775,6 +10832,4359 @@
         {
           "title": "附加内容",
           "blocks": []
+        }
+      ]
+    },
+    {
+      "id": "e20890ae0b0ec5e0",
+      "name": "炒青菜",
+      "category": "vegetable",
+      "aliases": [],
+      "ingredients": "小青菜 350g 蒜 2 瓣 食用油 12ml 盐 1.5g",
+      "difficulty": null,
+      "image": "recipes/photos/27742d0f1f57a94f6312.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "小青菜 350g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 2 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 12ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1.5g"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "青菜逐叶洗净，切去老根；较粗的菜梗与菜叶分开放。蒜切末。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅烧热放油，下蒜末炒香，先下菜梗翻炒约 1 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入菜叶，大火翻炒 1～2 分钟；锅太干时沿锅边加 20ml 清水。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "炒到菜梗熟软、菜叶断生后加盐，翻匀出锅。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "洗好的菜尽量沥干，分批下锅，避免一下倒入太多水。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aab97f837829fa2e",
+      "name": "炒杭白菜",
+      "category": "vegetable",
+      "aliases": [],
+      "ingredients": "杭白菜 350g 蒜 2 瓣 食用油 12ml 盐 1.5g 清水 30ml",
+      "difficulty": null,
+      "image": "recipes/photos/edc3a29a2c28070c97ab.webp",
+      "imageNote": "叶菜成品参考图，品种和摆盘以实际用料为准。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "杭白菜 350g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 2 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 12ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1.5g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 30ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "杭白菜切去根部后逐叶洗净，切成 4cm 长段，梗叶分开。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，下蒜末炒香，加入菜梗翻炒 1 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "下菜叶翻炒，加清水，盖锅盖焖 1～2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "确认菜梗已经熟软后开盖加盐，大火翻匀，略收水分后盛出。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "挑新鲜嫩叶，老梗可削去外皮或先切薄再炒。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3110b6a068c4cb8",
+      "name": "炒土豆丝",
+      "category": "vegetable",
+      "aliases": [],
+      "ingredients": "土豆 2 个，约 350g 蒜 2 瓣 小葱 1 根 食用油 15ml 盐 1.5g 米醋 5ml，可不放",
+      "difficulty": null,
+      "image": "recipes/photos/3acd021d4ea8b09c14fc.webp",
+      "imageNote": "土豆丝成品参考图，配图为凉拌做法。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "土豆 2 个，约 350g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 2 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1.5g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "米醋 5ml，可不放"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "土豆去皮切均匀细丝，用清水冲洗两遍后沥干；葱蒜切好。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，下蒜末炒香，倒入土豆丝中大火翻炒 2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "沿锅边加 30ml 水，继续翻炒 2～3 分钟，炒到土豆丝熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加盐；喜欢微酸口味的加米醋，撒葱花，翻匀出锅。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "不用发芽或明显发绿的土豆。土豆丝粗细尽量一致，避免有的已焦、有的还生。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "183597927d3cb711",
+      "name": "炒韭菜银牙",
+      "category": "vegetable",
+      "aliases": [],
+      "ingredients": "绿豆芽 250g 韭菜 100g 蒜 1 瓣 食用油 12ml 盐 1.5g 生抽 5ml",
+      "difficulty": null,
+      "image": "recipes/photos/16528ea3d5a7261308a5.webp",
+      "imageNote": "绿豆芽成品参考图，韭菜用量和摆盘以文字做法为准。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "绿豆芽 250g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "韭菜 100g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 1 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 12ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1.5g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 5ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "绿豆芽摘去坏芽并洗净；韭菜洗净切 4cm 段，蒜切末。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，蒜末炒香后下豆芽，大火翻炒约 2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入韭菜段，继续翻炒约 1 分钟，至豆芽和韭菜均已熟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入盐和生抽，翻匀后立即装盘。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "这里的银牙用绿豆芽。沥干再炒，锅铲持续翻动，受热更均匀。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6e36ed4b9ac9009",
+      "name": "炒冬瓜",
+      "category": "vegetable",
+      "aliases": [],
+      "ingredients": "冬瓜 400g 蒜 2 瓣 小葱 1 根 食用油 12ml 盐 1.5g 清水 80ml",
+      "difficulty": null,
+      "image": "recipes/photos/08608f3416610b4c6827.webp",
+      "imageNote": "冬瓜家常菜参考图，配图为红烧做法。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "冬瓜 400g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 2 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 12ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1.5g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 80ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "冬瓜去皮去瓤，切成约 4mm 厚的片；蒜切末，小葱切段。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，下蒜末炒香，倒入冬瓜翻炒 2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入清水，盖盖中小火焖 4～6 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "冬瓜熟软、略透明后，加盐和葱花，开盖炒匀收汁。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "冬瓜片厚时需要延长焖煮；用筷子能轻松夹断即可。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7be4e700db7643d",
+      "name": "炒茼蒿",
+      "category": "vegetable",
+      "aliases": [],
+      "ingredients": "茼蒿 350g 蒜 3 瓣 食用油 12ml 盐 1.5g",
+      "difficulty": null,
+      "image": "recipes/photos/c240fbc0f1ceb99ba957.webp",
+      "imageNote": "茼蒿成品参考图，配图为凉拌做法。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "茼蒿 350g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 3 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 12ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1.5g"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "茼蒿去老根、黄叶，洗净切段，粗梗和嫩叶分开；蒜切末。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅烧热放油，下蒜末略炒，再下茼蒿梗翻炒约 1 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "倒入嫩叶，翻炒 1～2 分钟至完全断生、梗已熟软。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加盐，快速翻匀后装盘。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "茼蒿容易出水，盐在快出锅时再放。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b16dfd40230ad6a",
+      "name": "红烧鸡",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "带骨鸡腿或鸡块 600g 姜 4 片 蒜 3 瓣 葱 1 根 八角 1 个 食用油 15ml 生抽 20ml 老抽 5ml 料酒 15ml 冰糖 8g 热水 500ml",
+      "difficulty": null,
+      "image": "recipes/photos/3b58b11c6e5a80abc925.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "带骨鸡腿或鸡块 600g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 4 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 3 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "八角 1 个"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "老抽 5ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "冰糖 8g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热水 500ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡块处理干净，冷水下锅，水开后煮 3 分钟，撇沫捞出沥干。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅放油，下姜蒜、八角炒香，加入鸡块煎炒到表面略黄。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "倒入料酒、生抽、老抽，加入冰糖，炒匀上色。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "倒入热水至基本没过鸡块，放葱结，烧开后转小火盖盖焖 25～35 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "确认鸡块最厚处也已熟透，夹去葱结，大火收至汤汁浓稠后出锅。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡块大小不同，焖煮时间也不同；中途水少时补热水，肉一定要熟透。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "335b59382dcf560b",
+      "name": "可乐鸡翅",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "鸡翅中 10 只，约 500g 普通含糖可乐 330ml 姜 4 片 小葱 1 根 生抽 15ml 老抽 3ml 料酒 10ml 食用油 10ml",
+      "difficulty": null,
+      "image": "recipes/photos/3ca823a5707ad2b6ca18.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡翅中 10 只，约 500g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "普通含糖可乐 330ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 4 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "老抽 3ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 10ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡翅两面各划两刀，冷水下锅加 2 片姜和料酒，水开煮 3 分钟，捞出沥干。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅内少油，下剩余姜片，放鸡翅，中小火煎至两面金黄。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "倒入可乐、生抽和老抽，加入葱结；烧开后转中小火盖盖煮 18～25 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "检查鸡翅已完全熟透，捞出葱姜，开盖转大火收汁。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "汤汁能挂住鸡翅时关火，装盘。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "用普通含糖可乐，不再额外加糖。收汁时多翻动，避免糖汁烧焦。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b427685eefa2aa23",
+      "name": "红烧翅根",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "鸡翅根 8 个，约 600g 姜 4 片 葱 1 根 八角 1 个 食用油 15ml 生抽 20ml 老抽 5ml 料酒 15ml 冰糖 8g 热水 500ml",
+      "difficulty": null,
+      "image": "recipes/photos/3ca823a5707ad2b6ca18.webp",
+      "imageNote": "鸡翅家常菜参考图，配图为可乐鸡翅；本菜用翅根。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡翅根 8 个，约 600g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 4 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "八角 1 个"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "老抽 5ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "冰糖 8g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热水 500ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "翅根较厚的一侧划两刀，冷水下锅加料酒，烧开煮 3 分钟，捞出沥干。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，姜片和八角炒香，放翅根煎至表面微黄。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加生抽、老抽、冰糖和热水，放葱结，烧开。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "转小火盖盖焖 25～35 分钟，中途翻面，煮到最厚处熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "开盖大火收汁，盛出装盘。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "翅根比翅中厚，不要只看外皮颜色判断是否已经熟。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e2f88c0a8a3a923",
+      "name": "红烧鱼",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "已处理的鲫鱼或鲈鱼 1 条，约 600g 姜 5 片 蒜 3 瓣 葱 1 根 食用油 20ml 料酒 15ml 生抽 20ml 老抽 3ml 白糖 5g 热水 350ml",
+      "difficulty": null,
+      "image": "recipes/photos/42e67117965086c97ffd.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "已处理的鲫鱼或鲈鱼 1 条，约 600g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 5 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 3 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "老抽 3ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "白糖 5g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热水 350ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鱼清理干净，擦干表面，两面各划两刀；葱切段。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅烧热后加油，放姜片，放鱼中火煎 3～4 分钟，定型后翻面再煎。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入蒜、葱和料酒，再加生抽、老抽、糖与热水。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "烧开后中小火焖 12～18 分钟，中途把汤汁淋在鱼身上；确保鱼最厚处也完全熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "开盖略收汁，小心铲出整鱼，把汤汁浇上。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鱼刺要注意挑除。鱼体较大或较厚时，增加热水并延长焖煮。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47e4c4752e7a38be",
+      "name": "红烧排骨",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "猪肋排 500g 姜 4 片 小葱 1 根 八角 1 个 食用油 15ml 料酒 15ml 生抽 20ml 老抽 5ml 冰糖 10g 热水 700ml",
+      "difficulty": null,
+      "image": "recipes/photos/8cc3922dee5e305a5897.webp",
+      "imageNote": "排骨成品参考图，配图为糖醋做法。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪肋排 500g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 4 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "八角 1 个"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "老抽 5ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "冰糖 10g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热水 700ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "排骨冷水下锅，加料酒，烧开煮 3～5 分钟，撇沫后捞出。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅放油，下姜片和八角炒香，加入排骨翻炒 2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加生抽、老抽和冰糖，炒匀，再倒入热水没过排骨。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "放葱结，烧开后转小火盖盖焖 40～50 分钟，至排骨熟透、肉已软嫩。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "取出葱结，大火收汁，翻匀后装盘。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "不用炒糖色也能做。中途别烧干，需加水时补热水。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4b2f5dff6a1c1b0",
+      "name": "红烧鸭腿",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "鸭腿 2 只，约 650g 姜 5 片 蒜 3 瓣 葱 1 根 八角 1 个 料酒 20ml 生抽 20ml 老抽 5ml 冰糖 10g 热水 700ml 食用油 5ml",
+      "difficulty": null,
+      "image": "recipes/photos/d33ac2cbc80af22d903a.webp",
+      "imageNote": "鸭肉成品参考图，配图为卤鸭；本菜使用鸭腿。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸭腿 2 只，约 650g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 5 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 3 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "八角 1 个"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "老抽 5ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "冰糖 10g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热水 700ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 5ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸭腿处理干净，厚处划刀；冷水下锅加一半姜片和料酒，水开煮 5 分钟，捞出沥干。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅内少油，鸭皮朝下中小火煎出部分鸭油，翻面略煎，倒出多余油脂。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "放剩余姜、蒜、八角，炒香；加生抽、老抽、冰糖和热水，放葱结。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "烧开后盖盖，小火焖 45～60 分钟，中途翻面，直到鸭腿熟透软嫩。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "捞去葱姜，大火收汁，整只或切块装盘。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸭腿较大时多留些焖煮时间，不用依靠大量油来炒。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20bc64f3b232c485",
+      "name": "红烧肉圆",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "猪肉末 300g，肥瘦约 3:7 鸡蛋 1 个 葱姜水 40ml 淀粉 15g 食用油 20ml 生抽 20ml，其中拌肉 10ml 老抽 3ml 白糖 5g 清水 450ml",
+      "difficulty": null,
+      "image": "recipes/photos/9211141a78fc33ed67a1.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪肉末 300g，肥瘦约 3:7"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡蛋 1 个"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "葱姜水 40ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "淀粉 15g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 20ml，其中拌肉 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "老抽 3ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "白糖 5g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 450ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "肉末加鸡蛋、拌肉用生抽、葱姜水和淀粉，沿一个方向搅拌至发黏。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "用湿手团成直径约 4cm 的肉圆，约 6～8 个。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "平底锅放油，中小火把肉圆轻轻煎到表面定型、略带金黄。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入清水、剩余生抽、老抽和糖，烧开后小火盖盖煮 20～25 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "切开一个确认中心完全熟透，再开盖略收汁，轻轻盛出。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "不要把肉圆团得太大；煎时只需定型，后面的焖煮不能省略。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0760884e2048af8e",
+      "name": "杂烩汤",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "猪肉丸 150g 火腿 50g 豆腐 150g 白菜 150g 香菇 3 朵 粉丝 30g 姜 2 片 食用油 5ml 盐 2g 清水 900ml",
+      "difficulty": null,
+      "image": "recipes/photos/de9ac7f1f2b509a61e76.webp",
+      "imageNote": "丸子杂烩汤成品参考图，配菜以用料清单为准。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪肉丸 150g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "火腿 50g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "豆腐 150g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "白菜 150g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "香菇 3 朵"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "粉丝 30g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 2 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 5ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 900ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "香菇切片，白菜梗叶分开切段，豆腐、火腿切块；粉丝按包装说明泡软。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅内少油炒香姜和香菇，加清水煮开。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "放肉丸，保持小沸煮 15～20 分钟，确保丸子中心熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入白菜梗、火腿和豆腐，煮 5 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "再放白菜叶和粉丝，按粉丝包装要求煮熟；加盐调味出锅。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "肉丸如果是冷冻的，要充分煮透；丸子较大时延长时间。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1df4f7b386770ee",
+      "name": "水煮肉片",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "猪里脊 300g 白菜或生菜 250g 淀粉 12g 料酒 10ml 生抽 15ml 豆瓣酱 15g 姜 3 片 蒜 3 瓣 干辣椒 2g，可减量 花椒 1g，可不放 食用油 25ml 清水 700ml",
+      "difficulty": null,
+      "image": "recipes/photos/6afb44c7ad6a99885e31.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪里脊 300g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "白菜或生菜 250g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "淀粉 12g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "豆瓣酱 15g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 3 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 3 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "干辣椒 2g，可减量"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "花椒 1g，可不放"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 25ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 700ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "里脊切薄片，加料酒、10ml 生抽、淀粉和 20ml 清水抓匀，腌 15 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "白菜洗净切段，沸水中煮到熟软，捞入大碗铺底。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅放 15ml 油，炒香姜蒜和豆瓣酱，加清水及剩余生抽，煮开 3 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "肉片逐片下入，全部下完后保持沸腾煮 3～5 分钟，确认每片均已熟透，再连汤倒入碗中。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "表面放干辣椒和花椒；另把剩余油烧热，少量、缓慢浇在辣椒上即可。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "豆瓣酱已有咸味，尝过汤汁再决定是否补盐。不吃辣可减豆瓣酱并省略淋油。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d0c0b3c41bbd830",
+      "name": "酸菜鱼",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "去骨鱼片 400g 酸菜 150g 姜 4 片 蒜 3 瓣 淀粉 10g 料酒 10ml 盐 2g，其中腌鱼 1g 食用油 20ml 清水 800ml 白胡椒粉 少许",
+      "difficulty": null,
+      "image": "recipes/photos/f01f13d8b885ec76c2f8.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "去骨鱼片 400g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "酸菜 150g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 4 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 3 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "淀粉 10g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g，其中腌鱼 1g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 800ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "白胡椒粉 少许"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鱼片检查并挑除鱼刺，加入腌鱼用盐、料酒、淀粉和 20ml 水抓匀。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "酸菜洗净挤水切段，姜蒜切好。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅放油炒香姜蒜，下酸菜炒 2 分钟，倒入清水烧开，再煮 8 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "保持汤沸腾，逐片放入鱼片，煮 3～5 分钟至每片都已熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入剩余盐和白胡椒，尝味后盛出。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "用适合煮汤的正规去骨鱼片。酸菜咸度不同，盐可以少放后补。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9245d95b4192d459",
+      "name": "梅菜扣肉",
+      "category": "meat",
+      "aliases": [],
+      "ingredients": "带皮五花肉 500g 梅干菜 80g 姜 4 片 葱 1 根 料酒 15ml 生抽 20ml 老抽 5ml 白糖 8g 食用油 10ml 清水 适量",
+      "difficulty": null,
+      "image": "recipes/photos/18a26df20f469d20d3e5.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "带皮五花肉 500g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "梅干菜 80g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 4 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "老抽 5ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "白糖 8g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 适量"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "梅干菜泡软，反复洗掉沙土，挤干切碎。五花肉冷水下锅，加姜、葱和料酒，煮 25～30 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "捞出五花肉，擦干表面，抹少量老抽。锅内少油，中小火把肉皮略煎上色，取出放凉切厚片。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅留少量油，下梅干菜炒香，加生抽、糖和 100ml 水煮 3 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "肉片皮朝下排入耐热碗，铺上梅干菜和汤汁。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒸锅水开后放入，盖上碗盖或盘子，中小火蒸 75～90 分钟，中途给蒸锅补足热水。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "肉已软烂后取出，扣上深盘，小心翻转，揭碗上桌。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "这是少油煎皮的家常做法，不要求大锅油炸。碗盘和汤汁很烫，倒扣时用隔热手套。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71f13c7e115b7de7",
+      "name": "青椒炒肉",
+      "category": "stir",
+      "aliases": [],
+      "ingredients": "猪瘦肉 250g 青椒 200g 蒜 2 瓣 生抽 15ml 淀粉 8g 料酒 10ml 食用油 15ml 盐 1g",
+      "difficulty": null,
+      "image": "recipes/photos/6119670da587b7646822.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪瘦肉 250g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "青椒 200g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 2 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "淀粉 8g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1g"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪肉切丝，加 10ml 生抽、料酒、淀粉和 15ml 水抓匀，腌 10 分钟。青椒去蒂去籽切丝。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，肉丝摊开炒散，炒到全部熟透后盛出。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅中留油炒香蒜末，下青椒翻炒约 2 分钟；太干时加 20ml 水。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "青椒断生后倒回肉丝，加剩余生抽和盐，再炒匀约 1 分钟出锅。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "喜欢不辣的选普通菜椒；肉丝不结成大团，更容易均匀炒熟。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53b02a10b202580e",
+      "name": "香干炒肉",
+      "category": "stir",
+      "aliases": [],
+      "ingredients": "香干 200g 猪瘦肉 200g 青椒 1 个 蒜 2 瓣 生抽 15ml 淀粉 6g 料酒 10ml 食用油 15ml 清水 40ml",
+      "difficulty": null,
+      "image": "recipes/photos/e7614b851e959d424669.webp",
+      "imageNote": "香干炒肉成品参考图，配图带芹菜，配菜可按用料清单调整。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "香干 200g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪瘦肉 200g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "青椒 1 个"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 2 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "淀粉 6g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 40ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "香干切条，青椒切丝；猪肉切丝，加料酒、5ml 生抽和淀粉拌匀。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，下肉丝炒散、炒熟，盛出。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅内余油下蒜和青椒，炒香后放香干翻炒 1 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "倒入清水及剩余生抽，焖煮 2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加回肉丝再炒匀 1 分钟，尝味后盛出。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "香干本身有咸味，可先不加盐。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "373df68d8631f567",
+      "name": "芸豆肉丝",
+      "category": "stir",
+      "aliases": [],
+      "ingredients": "新鲜芸豆（四季豆）250g 猪瘦肉 200g 蒜 3 瓣 生抽 15ml 淀粉 6g 料酒 10ml 食用油 15ml 盐 1g",
+      "difficulty": null,
+      "image": "recipes/photos/77b5a9840bdb75b6a69a.webp",
+      "imageNote": "四季豆炒肉参考图，配图为榄菜肉末做法；本菜将肉切丝。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "新鲜芸豆（四季豆）250g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪瘦肉 200g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 3 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "淀粉 6g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1g"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "芸豆去两头和筋，洗净后放入沸水，保持沸腾煮 10 分钟以上，直到熟软，再捞出切斜丝。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪肉切丝，加料酒、5ml 生抽、淀粉和 15ml 水抓匀。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，下肉丝炒散并炒熟，盛出。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅中余油炒香蒜末，下已经煮熟的芸豆丝翻炒 2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "倒回肉丝，加剩余生抽和盐，炒匀后盛出。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "芸豆必须烧熟煮透，不能为了颜色或脆感缩短前面的煮制时间。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "430c7b2e74d3c4c3",
+      "name": "土豆肉丝",
+      "category": "stir",
+      "aliases": [],
+      "ingredients": "土豆 300g 猪瘦肉 200g 蒜 2 瓣 生抽 15ml 淀粉 6g 料酒 10ml 食用油 15ml 盐 1g 清水 50ml",
+      "difficulty": null,
+      "image": "recipes/photos/2e291552146660156c0c.webp",
+      "imageNote": "土豆炒肉成品参考图，配图为土豆片做法；本菜切丝。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "土豆 300g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪瘦肉 200g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 2 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "淀粉 6g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 50ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "土豆去皮切细丝，冲洗掉表面淀粉后沥干。猪肉切丝，加料酒、5ml 生抽和淀粉拌匀。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，肉丝炒散并炒熟，盛出备用。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅中余油炒香蒜末，下土豆丝翻炒 2 分钟，加清水，继续炒煮 3～4 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "土豆丝熟透后倒回肉丝，加剩余生抽和盐，翻炒均匀出锅。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "土豆不能使用发芽、发绿的；丝切得粗时要多炒煮一会儿。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "841162e482aa4350",
+      "name": "芹菜肉丝",
+      "category": "stir",
+      "aliases": [],
+      "ingredients": "芹菜 250g 猪瘦肉 200g 蒜 2 瓣 生抽 15ml 淀粉 6g 料酒 10ml 食用油 15ml 盐 1g",
+      "difficulty": null,
+      "image": "recipes/photos/e7614b851e959d424669.webp",
+      "imageNote": "芹菜炒肉成品参考图，配图带香干，配菜以用料清单为准。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "芹菜 250g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪瘦肉 200g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 2 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "淀粉 6g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 1g"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "芹菜择洗干净，粗梗剖开切 4cm 段；猪肉切丝，加料酒、5ml 生抽和淀粉拌匀。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，下肉丝炒散、炒熟后盛出。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜末入锅炒香，放芹菜翻炒约 2 分钟，加入 30ml 水再炒煮 1～2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "芹菜熟透后倒回肉丝，加剩余生抽和盐，翻匀装盘。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "芹菜梗太老时先撕去外侧粗筋，口感更好。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2f466e760646b06",
+      "name": "炒螺蛳",
+      "category": "stir",
+      "aliases": [],
+      "ingredients": "正规渠道购买的可食用螺蛳 500g 姜 5 片 蒜 4 瓣 葱 2 根 干辣椒 2 个，可不放 生抽 20ml 料酒 20ml 白糖 3g 食用油 15ml 开水 400ml",
+      "difficulty": null,
+      "image": "recipes/photos/8af42646f13798513cea.webp",
+      "imageNote": "炒螺成品参考图，螺的品种和调味以实际用料为准。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "正规渠道购买的可食用螺蛳 500g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 5 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "蒜 4 瓣"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "葱 2 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "干辣椒 2 个，可不放"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "白糖 3g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "开水 400ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "按商家要求处理螺蛳并反复刷洗，剔除死螺、破损螺和异味螺。处理尾部时注意防止碎壳混入。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅里放足量水，水开下螺蛳，再次煮沸后持续煮 10 分钟，捞出沥干。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油，下姜蒜、葱白和干辣椒炒香，加入螺蛳翻炒。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入料酒、生抽、糖和开水，烧开后盖盖，保持沸腾状态煮 15 分钟以上，确保螺肉彻底熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "开盖略收汁，撒葱段，翻匀装盘。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "吐沙、浸泡、酒腌都不能代替煮熟。不要使用来源不明的野生螺，也不要生吃或半生吃。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "445c7885e5d2987d",
+      "name": "煎豆腐",
+      "category": "stir",
+      "aliases": [],
+      "ingredients": "北豆腐 350g 鸡蛋 1 个，可不放 食用油 20ml 生抽 10ml 清水 40ml 小葱 1 根",
+      "difficulty": null,
+      "image": "recipes/photos/607be74f69b93f3cdcf5.webp",
+      "imageNote": "煎豆腐成品参考图，配图带酱汁，调味以文字做法为准。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "北豆腐 350g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡蛋 1 个，可不放"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 20ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 40ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小葱 1 根"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "北豆腐切 1cm 厚片，用厨房纸轻轻吸去表面水分；鸡蛋打散。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "不粘锅烧热放油；豆腐可薄薄裹一层蛋液，平铺入锅。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "中小火煎约 3 分钟，底面定型金黄后翻面，再煎另一面至金黄。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入生抽和清水，小火再煮 2～3 分钟，确认豆腐内部热透、蛋液完全熟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "撒葱花，汤汁略收干后装盘。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "等一面定型再翻，豆腐不容易碎；不裹蛋液也能做。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28dc6d942fec9635",
+      "name": "番茄蛋汤",
+      "category": "soup",
+      "aliases": [
+        "西红柿鸡蛋汤",
+        "番茄鸡蛋汤"
+      ],
+      "ingredients": "番茄 2 个，约 300g 鸡蛋 2 个 小葱 1 根 食用油 8ml 盐 2g 清水 700ml",
+      "difficulty": null,
+      "image": "recipes/photos/6857a5338e9c6d4b73be.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "番茄 2 个，约 300g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡蛋 2 个"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 8ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 700ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "番茄洗净去蒂切小块，鸡蛋打散，小葱切末。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅放油，下番茄炒 2～3 分钟，炒软出汁。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入清水，烧开后煮 4～5 分钟，加盐。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "保持汤沸腾，缓慢淋入蛋液，轻轻拨散；再次煮开后继续煮约 1 分钟，至蛋花熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "撒葱花即可。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "想汤汁浓些，可把一部分番茄切得更碎；用普通热水就可以。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd00fc5d77684642",
+      "name": "紫菜蛋汤",
+      "category": "soup",
+      "aliases": [
+        "紫菜蛋花汤",
+        "紫菜鸡蛋汤"
+      ],
+      "ingredients": "干紫菜 5g 鸡蛋 2 个 小葱 1 根 盐 2g 香油 3ml，可不放 清水 750ml",
+      "difficulty": null,
+      "image": "recipes/photos/d3afcecadd7ed05024e1.webp",
+      "imageNote": "海藻蛋汤成品参考图，配图使用其他海藻；本菜用紫菜。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "干紫菜 5g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡蛋 2 个"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "香油 3ml，可不放"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 750ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "紫菜按包装要求清洗或整理，鸡蛋打散，小葱切末。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水煮开，下紫菜煮 2～3 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "保持沸腾，缓缓淋入蛋液，轻轻搅成蛋花。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "再煮开约 1 分钟，确认蛋液全熟，加入盐、葱花和香油。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "不要一次倒入一整团蛋液；少量缓慢淋入，蛋花更均匀。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af8065e005e3533e",
+      "name": "排骨藕汤",
+      "category": "soup",
+      "aliases": [],
+      "ingredients": "猪排骨 400g 莲藕 300g 姜 4 片 料酒 15ml 盐 2g 清水 1200ml",
+      "difficulty": null,
+      "image": "recipes/photos/d4ce3a40ce9844ebc3f7.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪排骨 400g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "莲藕 300g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 4 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 1200ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "排骨冷水下锅，加料酒，水开煮 3～5 分钟，捞出备用。莲藕去皮切滚刀块。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "汤锅放排骨、姜和清水，烧开后撇去浮沫。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "转小火盖盖炖 35 分钟，放入莲藕。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "继续小火炖 30～40 分钟，直到排骨和莲藕均已熟软。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加盐，搅匀即可盛出。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "炖汤中途需补水时加热水。莲藕品种不同，粉糯程度会有差别。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0f1ae517bd2107a",
+      "name": "冬瓜排骨汤",
+      "category": "soup",
+      "aliases": [],
+      "ingredients": "猪排骨 400g 冬瓜 350g 姜 4 片 料酒 15ml 盐 2g 清水 1100ml",
+      "difficulty": null,
+      "image": "recipes/photos/1c313f75ced5873ade3c.webp",
+      "imageNote": "冬瓜汤成品参考图，配料以文字用料为准。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪排骨 400g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "冬瓜 350g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 4 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 1100ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "排骨冷水下锅，加料酒，烧开煮 3～5 分钟，捞出；冬瓜去皮去瓤切块。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "汤锅加排骨、姜和清水，烧开后转小火，盖盖炖 40～50 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入冬瓜块，继续煮 12～18 分钟，直到冬瓜熟软、排骨熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加盐调味，稍煮片刻后盛出。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "冬瓜不要一开始就放，分开加入比较容易控制软硬。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "067e13d1d523d525",
+      "name": "青菜豆腐汤",
+      "category": "soup",
+      "aliases": [],
+      "ingredients": "小青菜 200g 豆腐 250g 姜 2 片 食用油 5ml 盐 2g 清水 800ml",
+      "difficulty": null,
+      "image": "recipes/photos/079f5b7267c4216a7bbe.webp",
+      "imageNote": "青菜豆腐汤参考图，配图用菠菜，也可按清单用小青菜。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "小青菜 200g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "豆腐 250g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 2 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 5ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 800ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "青菜洗净切段，梗叶分开；豆腐切小块。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "汤锅放油和姜片略炒，加入清水煮开。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "放豆腐，小火煮 5 分钟，再放青菜梗煮 2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入菜叶，继续煮 1～2 分钟，至青菜熟软、豆腐热透，加盐调味。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "豆腐入锅后轻轻推开即可，不要大力搅碎。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25b6b25cddbb560a",
+      "name": "青菜肉圆汤",
+      "category": "soup",
+      "aliases": [],
+      "ingredients": "猪肉末 250g 小青菜 200g 姜 2 片 葱姜水 30ml 淀粉 10g 生抽 5ml 盐 2g，其中拌肉 1g 清水 900ml",
+      "difficulty": null,
+      "image": "recipes/photos/de9ac7f1f2b509a61e76.webp",
+      "imageNote": "青菜肉圆汤参考图，配图带粉条，配料以用料清单为准。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "猪肉末 250g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小青菜 200g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 2 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "葱姜水 30ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "淀粉 10g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "生抽 5ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g，其中拌肉 1g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 900ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "肉末加葱姜水、淀粉、生抽和拌肉用盐，沿一个方向搅拌至黏稠。青菜洗净切段。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅内清水放姜片煮开后转小火，湿手把肉馅团成直径约 3cm 的小肉圆，逐个放入。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "全部下完后煮开，保持小沸 15～20 分钟；切开一个确认丸子中心完全熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入青菜梗煮 2 分钟，再加菜叶煮 1～2 分钟至熟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "用剩余盐调味，盛出即可。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "肉圆不要只看浮起就出锅，要给中心充分煮熟的时间。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46137837e77f3400",
+      "name": "萝卜豆腐汤",
+      "category": "soup",
+      "aliases": [],
+      "ingredients": "白萝卜 300g 豆腐 250g 姜 2 片 小葱 1 根 食用油 8ml 盐 2g 清水 900ml",
+      "difficulty": null,
+      "image": "recipes/photos/b52acd459268ca7151ca.webp",
+      "imageNote": "豆腐清汤参考图，配图带白菜；本菜搭配白萝卜。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "白萝卜 300g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "豆腐 250g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 2 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 8ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 900ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "萝卜去皮切细条或薄片，豆腐切块，小葱切末。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "锅放油和姜片，加入萝卜翻炒 1～2 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加清水烧开，转小火煮 10 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "下豆腐再煮 5～8 分钟，直到萝卜熟软、豆腐热透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加盐，撒葱花即可。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "萝卜切得较厚时，需要适当延长煮制时间。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60913919407f8d27",
+      "name": "鸡汤",
+      "category": "soup",
+      "aliases": [],
+      "ingredients": "鸡块 600g 姜 4 片 干香菇 4 朵，可不放 料酒 15ml 盐 2g 清水 1400ml",
+      "difficulty": null,
+      "image": "recipes/photos/3ab2c419c884fb3ce12f.webp",
+      "imageNote": "",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鸡块 600g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 4 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "干香菇 4 朵，可不放"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "清水 1400ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "干香菇洗净泡软。鸡块冷水下锅，加料酒，烧开煮 3 分钟，捞出。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "汤锅放鸡块、姜片、香菇和清水，大火烧开，撇去浮沫。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "转小火盖盖炖 60～80 分钟，保持轻微沸腾。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "确认鸡块最厚处完全熟透、肉已软嫩后加盐，再煮 2 分钟。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "用普通汤锅小火炖即可。中途需要补水时加热水，鸡块大时适当延长时间。"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3abce9bc48450f40",
+      "name": "鲫鱼汤",
+      "category": "soup",
+      "aliases": [],
+      "ingredients": "已处理的鲫鱼 1 条，约 500g 姜 5 片 小葱 1 根 食用油 15ml 料酒 10ml 盐 2g 开水 1000ml",
+      "difficulty": null,
+      "image": "recipes/photos/98c4c00aa54a7e025489.webp",
+      "imageNote": "鱼汤成品参考图，配图为昂刺鱼豆腐汤；本菜用鲫鱼。",
+      "source": null,
+      "sourceName": "喵黑白家常做法整理",
+      "sourceKind": "home",
+      "sections": [
+        {
+          "title": "必备原料和用量（2人份）",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "已处理的鲫鱼 1 条，约 500g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "姜 5 片"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "小葱 1 根"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "食用油 15ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "料酒 10ml"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "盐 2g"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "开水 1000ml"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "操作",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": true,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "鲫鱼清理干净并擦干，两面各划两刀。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "热锅放油和姜片，鱼下锅中火煎至定型，再翻面煎至微黄。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "加入料酒，沿锅边倒入开水，放葱结，大火煮开 5 分钟。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "转中小火继续煮 15～20 分钟，确保鱼最厚处完全熟透。"
+                  }
+                ],
+                [
+                  {
+                    "kind": "text",
+                    "text": "捞出葱结，加盐调味；盛出时留意鱼刺。"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "附加内容",
+          "blocks": [
+            {
+              "kind": "list",
+              "ordered": false,
+              "start": 1,
+              "items": [
+                [
+                  {
+                    "kind": "text",
+                    "text": "汤色与煎鱼、沸腾程度有关，不必为了颜色额外加奶。喝汤、吃鱼都要仔细挑刺。"
+                  }
+                ]
+              ]
+            }
+          ]
         }
       ]
     }

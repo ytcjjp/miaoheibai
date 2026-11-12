@@ -26,6 +26,25 @@
       && saved.favorites.every(id => index.has(id)) && new Set(saved.favorites).size === saved.favorites.length
       && (saved.menu === null || !!saved.menu && validDay(saved.menu.day) && validIds(saved.menu.ids));
   }
+  function restore(saved) {
+    if (valid(saved)) return saved;
+    if (!saved || !saved.menu || !valid({ ...saved, menu: null }) || !validDay(saved.menu.day)
+        || !Array.isArray(saved.menu.ids) || saved.menu.ids.length !== groups.length || new Set(saved.menu.ids).size !== groups.length) throw new Error('Invalid saved menu');
+    const ids = saved.menu.ids.slice();
+    ids.forEach((id, slot) => {
+      const recipe = get(id), change = (data.categoryChanges || {})[id];
+      if (!recipe || recipe.category !== groups[slot].id && (!change || change.from !== groups[slot].id)) throw new Error('Invalid saved menu category');
+    });
+    ids.forEach((id, slot) => {
+      if (get(id).category !== groups[slot].id) {
+        const replacement = recipes.find(recipe => recipe.category === groups[slot].id && !ids.includes(recipe.id));
+        if (!replacement) throw new Error('Cannot update saved menu');
+        ids[slot] = replacement.id;
+      }
+    });
+    const next = { ...saved, menu: { ...saved.menu, ids }, favorites: saved.favorites.slice() };
+    if (!valid(next)) throw new Error('Invalid saved menu'); return next;
+  }
   function choose(category, previous, source) {
     const pool = recipes.filter(recipe => recipe.category === category && recipe.id !== previous);
     if (!pool.length) throw new Error('No dish available');
@@ -43,7 +62,7 @@
     const terms = String(query).normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);
     const owned = favorites === null ? null : new Set(favorites);
     return recipes.filter(recipe => (category === 'all' || recipe.category === category) && (!owned || owned.has(recipe.id))
-      && terms.every(term => (recipe.name + ' ' + recipe.ingredients).normalize('NFKC').toLowerCase().includes(term)));
+      && terms.every(term => (recipe.name + ' ' + (recipe.aliases || []).join(' ') + ' ' + recipe.ingredients).normalize('NFKC').toLowerCase().includes(term)));
   }
-  return { groups, recipes, get, fresh, valid, validIds, draw, replace, search, dayKey: random.dayKey };
+  return { groups, recipes, get, fresh, valid, restore, validIds, draw, replace, search, dayKey: random.dayKey };
 });

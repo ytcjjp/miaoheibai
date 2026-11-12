@@ -6,7 +6,7 @@
   let category = 'all', onlyFavorites = false, recipeId = null, origin = 'meal', bookScroll = 0;
   try {
     const raw = localStorage.getItem(key);
-    if (raw !== null) { const value = JSON.parse(raw); if (!core.valid(value)) throw new Error('invalid menu'); state = value; }
+    if (raw !== null) state = core.restore(JSON.parse(raw));
   } catch (_) { failed = true; }
   const group = id => core.groups.find(value => value.id === id);
   function el(tag, className, text) {
@@ -99,6 +99,10 @@
     origin = from; if (from === 'cookbook') bookScroll = window.scrollY; recipeId = id;
     $('recipe-name').textContent = recipe.name;
     $('recipe-meta').textContent = group(recipe.category).name + (recipe.difficulty ? ' · 难度 ' + '★'.repeat(recipe.difficulty) : '');
+    $('recipe-source').textContent = recipe.sourceKind === 'home' ? '家常做法由喵黑白整理，用量为 2 人份。' : '菜谱选自 HowToCook《程序员做饭指南》，食材用量沿用原菜谱的参考份量。';
+    const credit = (window.RecipePhotoCredits || {})[recipe.image];
+    $('recipe-photo-credit').textContent = credit ? '图片：' + credit.author + ' · ' + credit.license + '（经尺寸、格式调整）\n' + credit.page + '\n许可：' + credit.licenseUrl : '图片来自 HowToCook《程序员做饭指南》（Unlicense）。';
+    $('recipe-image-note').textContent = recipe.imageNote || '';
     $('recipe-cover').hidden = !recipe.image; if (recipe.image) { $('recipe-cover').src = recipe.image; $('recipe-cover').alt = recipe.name; }
     const content = $('recipe-sections'); clear(content);
     recipe.sections.forEach(section => {

@@ -6,6 +6,7 @@ const crypto = require('node:crypto');
 const core = require('../app/src/main/assets/meal-core.js');
 const data = require('../app/src/main/assets/recipes/data.js');
 const photos = require('../app/src/main/assets/recipes/photo-sources.json');
+const home = require('../tools/home-recipes.json');
 const assetRoot = path.resolve(__dirname, '../app/src/main/assets');
 function rng(seed = 1) { return () => { seed ^= seed << 13; seed ^= seed >>> 17; seed ^= seed << 5; return seed >>> 0; }; }
 function inspect(blocks) {
@@ -17,14 +18,15 @@ function inspect(blocks) {
   }
 }
 test('every imported home recipe has a local cover, ingredients, full instructions, provenance and valid photo checksums', () => {
-  assert.equal(core.recipes.length, 45);
+  assert.equal(core.recipes.length, 78);
   assert.equal(new Set(core.recipes.map(recipe => recipe.id)).size, core.recipes.length);
   for (const category of core.groups) assert.ok(core.recipes.filter(recipe => recipe.category === category.id).length >= 6);
   for (const recipe of core.recipes) {
     assert.ok(photos[recipe.image], recipe.name + ' needs a dish photo');
     assert.ok(recipe.ingredients.trim());
     if (recipe.category === 'vegetable') assert.doesNotMatch(recipe.ingredients, /五花肉|瘦肉|肉末|鸡肉|牛肉|羊肉|火腿|腊肠|虾仁/);
-    assert.ok(recipe.source.startsWith(data.source.repository + '/blob/' + data.source.commit + '/dishes/'));
+    if (recipe.sourceKind === 'home') { assert.equal(recipe.source, null); assert.equal(recipe.sourceName, '喵黑白家常做法整理'); }
+    else assert.ok(recipe.source.startsWith(data.source.repository + '/blob/' + data.source.commit + '/dishes/'));
     assert.ok(recipe.sections.some(section => /原料/.test(section.title) && section.blocks.length));
     assert.ok(recipe.sections.some(section => /操作/.test(section.title) && section.blocks.length));
     recipe.sections.forEach(section => inspect(section.blocks));
@@ -33,7 +35,32 @@ test('every imported home recipe has a local cover, ingredients, full instructio
     assert.match(image, /^recipes\/photos\/[a-f0-9]{20}\.webp$/);
     const bytes = fs.readFileSync(path.join(assetRoot, image)); assert.ok(bytes.length > 500);
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'), source.sha256);
+    if (source.kind === 'commons') { assert.ok(source.author); assert.match(source.license, /CC BY|CC0|Public domain/); assert.match(source.licenseUrl, /^https?:\/\/creativecommons.org\//); }
   }
+});
+
+test('every requested dish is searchable in the exact requested category, with no duplicate names', () => {
+  assert.equal(new Set(core.recipes.map(recipe => recipe.name)).size, 78);
+  for (const [category, names] of Object.entries(home.requested)) for (const name of names) {
+    const results = core.search(name, category).filter(recipe => recipe.name === name);
+    assert.equal(results.length, 1, category + ': ' + name);
+  }
+  assert.equal(core.search('简易红烧肉')[0].name, '红烧肉');
+  assert.equal(core.search('蒜蓉空心菜')[0].name, '炒空心菜');
+});
+
+test('an existing menu with reclassified Kung Pao chicken keeps favorites, date and its three unchanged courses', () => {
+  const chicken = core.recipes.find(recipe => recipe.name === '宫保鸡丁');
+  const oldIds = ['白灼菜心', '宫保鸡丁', '黑椒牛柳', '昂刺鱼豆腐汤'].map(name => core.recipes.find(recipe => recipe.name === name).id);
+  const favorites = ['宫保鸡丁', '红烧肉', '炒空心菜'].map(name => core.recipes.find(recipe => recipe.name === name).id);
+  const old = { version: 1, favorites, menu: { day: '2026-11-12', ids: oldIds } }, snapshot = JSON.stringify(old);
+  assert.equal(core.valid(old), false);
+  const restored = core.restore(old);
+  assert.equal(core.valid(restored), true); assert.equal(restored.menu.day, old.menu.day);
+  assert.deepEqual(restored.favorites, favorites); assert.ok(restored.favorites.includes(chicken.id));
+  for (const slot of [0, 2, 3]) assert.equal(restored.menu.ids[slot], oldIds[slot]);
+  assert.equal(JSON.stringify(old), snapshot);
+  assert.throws(() => core.restore({ ...old, menu: { ...old.menu, ids: oldIds.slice().reverse() } }));
 });
 test('random meals always include one dish per category and replace all four previous dishes without mutation', () => {
   const source = rng(123); let previous = null; const seen = new Set();
