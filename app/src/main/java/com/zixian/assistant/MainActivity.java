@@ -58,6 +58,11 @@ public final class MainActivity extends Activity {
         if (webView != null) webView.evaluateJavascript("window.refreshBgm && window.refreshBgm()", null);
     }
 
+    @Override protected void onPause() {
+        if (webView != null) webView.evaluateJavascript("window.pauseLinkGame && window.pauseLinkGame()", null);
+        super.onPause();
+    }
+
     @Override protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);

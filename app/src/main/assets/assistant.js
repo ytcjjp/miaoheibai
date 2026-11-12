@@ -66,6 +66,7 @@
   }
 
   window.showAppPage = function (id) {
+    if (id !== 'link-game-page' && window.pauseLinkGame) window.pauseLinkGame();
     document.querySelectorAll('.page').forEach((page) => { page.hidden = page.id !== id; });
     window.scrollTo(0, 0);
   };
@@ -94,6 +95,9 @@
       window.showAppPage('surprise-page');
       if (window.refreshCat) window.refreshCat();
       if (window.openSurprise) window.openSurprise();
+    } else if (page === 'link-game') {
+      window.showAppPage('link-game-page');
+      if (window.openLinkGame) window.openLinkGame();
     } else if (page === 'cat' || page === 'cat-settings') {
       window.showAppPage('cat-page');
       if (window.refreshCat) window.refreshCat();
@@ -102,6 +106,7 @@
     } else window.showAppPage('home');
   };
   window.assistantBack = function () {
+    if (window.linkGameBack && window.linkGameBack()) return true;
     if (window.surpriseBack && window.surpriseBack()) return true;
     if (window.catBack && window.catBack()) return true;
     if (!$('editor-overlay').hidden) { closeEditor(); return true; }

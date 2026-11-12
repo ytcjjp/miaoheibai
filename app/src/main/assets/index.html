@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="lucky.css">
   <link rel="stylesheet" href="surprise.css">
+  <link rel="stylesheet" href="link-game.css">
 </head>
 <body>
   <main id="home" class="page">
@@ -39,7 +40,7 @@
     <section class="section tools" aria-labelledby="tools-title">
       <div class="section-heading">
           <div><p class="section-kicker">陪你安排好每一刻</p><h2 id="tools-title">今天用什么</h2></div>
-        <span class="section-count" aria-hidden="true">07</span>
+        <span class="section-count" aria-hidden="true">08</span>
       </div>
       <button id="open-timer" class="tool-row" type="button">
         <span class="tool-icon" aria-hidden="true">
@@ -56,6 +57,7 @@
       </div>
       <button class="tool-row lucky-entry" data-page="lucky" type="button"><span class="tool-icon"><img src="icons/paw-print.svg" alt=""></span><span class="tool-copy"><strong>每日幸运数字</strong><small>让小猫捎来一点好运</small></span><span class="arrow" aria-hidden="true">›</span></button>
       <button class="tool-row surprise-entry" data-page="surprise" type="button"><span class="tool-icon"><img src="surprises/box-lid.svg" alt=""></span><span class="tool-copy"><strong>猫咪拆盲盒</strong><small id="surprise-home-status">今天的小包裹待拆</small></span><span class="arrow" aria-hidden="true">›</span></button>
+      <button class="tool-row link-entry" data-page="link-game" type="button"><span class="tool-icon"><img src="link-cats/cat-0.svg" alt=""></span><span class="tool-copy"><strong>猫猫连连看</strong><small>给可爱的猫猫找个同伴</small></span><span class="arrow" aria-hidden="true">›</span></button>
     </section>
 
     <section id="home-agenda" class="section" hidden><button id="next-event-button" class="agenda-row" type="button"><img src="icons/calendar-days.svg" alt=""><span id="next-event-title"></span><strong id="next-event-time"></strong></button></section>
@@ -199,6 +201,19 @@
   </main>
   <div id="surprise-detail" class="sheet-backdrop" hidden><section class="editor-sheet" role="dialog" aria-modal="true" aria-labelledby="surprise-detail-heading"><div class="sheet-heading"><h2 id="surprise-detail-heading"></h2><button id="close-surprise-detail" class="icon-button" type="button" aria-label="关闭小收藏" title="关闭小收藏"><img src="icons/x.svg" alt=""></button></div><img id="surprise-detail-image" class="surprise-detail-art" src="surprises/cloud.svg" alt=""><p id="surprise-detail-story" class="surprise-detail-story"></p><p id="surprise-detail-meta" class="surprise-detail-meta"></p></section></div>
 
+  <main id="link-game-page" class="page" hidden>
+    <header class="timer-head"><button class="icon-button page-back" type="button" aria-label="返回首页" title="返回首页"><img src="icons/chevron-left.svg" alt=""></button><strong>猫猫连连看</strong><span class="head-spacer" aria-hidden="true"></span></header>
+    <div class="feature-content link-content">
+      <div class="link-heading"><div><h2>猫猫找同伴</h2><p id="link-best" class="link-best">最佳用时 · 暂无记录</p></div><img src="link-cats/cat-4.svg" alt="可爱的三花猫头"></div>
+      <div class="segmented link-modes" role="group" aria-label="棋盘大小"><button data-link-mode="cozy" type="button" aria-pressed="true">轻松 6 × 6</button><button data-link-mode="classic" type="button" aria-pressed="false">经典 6 × 8</button></div>
+      <div class="link-stats"><div class="link-stat"><small>用时</small><strong id="link-clock" role="timer" aria-live="off">00:00</strong></div><div class="link-stat"><small>剩余配对</small><strong id="link-remaining">18</strong></div><div class="link-stat"><small>已找回</small><strong id="link-cleared">0</strong></div></div>
+      <div id="link-frame" class="link-frame"><div id="link-board" class="link-board" role="group" aria-label="猫猫连连看棋盘"></div><svg id="link-route" class="link-route" aria-hidden="true"></svg><div id="link-mask" class="link-mask" hidden><img src="link-cats/cat-1.svg" alt=""><h3 id="link-mask-title">休息一小会儿</h3><p id="link-mask-copy"></p><button id="link-continue" class="primary-button" type="button">继续游戏</button></div></div>
+      <div class="link-tools" role="group" aria-label="游戏工具"><button id="link-hint" class="icon-button" type="button" aria-label="提示一对猫猫" title="提示一对猫猫"><img src="icons/lightbulb.svg" alt=""></button><button id="link-shuffle" class="icon-button" type="button" aria-label="洗牌" title="洗牌"><img src="icons/shuffle.svg" alt=""></button><button id="link-restart" class="icon-button" type="button" aria-label="重新开局" title="重新开局"><img src="icons/refresh-cw.svg" alt=""></button><button id="link-pause" class="icon-button" type="button" aria-label="暂停游戏" title="暂停游戏"><img id="link-pause-icon" src="icons/pause.svg" alt=""></button></div>
+      <p id="link-status" class="link-status" role="status"></p>
+    </div>
+  </main>
+  <div id="link-reset" class="sheet-backdrop" hidden><section class="editor-sheet" role="dialog" aria-modal="true" aria-labelledby="link-reset-heading"><div class="sheet-heading"><h2 id="link-reset-heading">换一盘猫猫？</h2></div><p class="link-reset-copy">当前这盘会重新开始。</p><div class="link-reset-actions"><button id="link-cancel-reset" class="secondary-button" type="button">继续本局</button><button id="link-confirm-reset" class="primary-button" type="button">重新开局</button></div></section></div>
+
   <main id="cat-page" class="page cat-page" hidden>
     <header class="timer-head"><button class="icon-button page-back" aria-label="返回首页" title="返回首页"><img src="icons/chevron-left.svg" alt=""></button><strong>黑白猫伙伴</strong><button id="open-cat-settings" class="icon-button" aria-label="猫咪伙伴设置" title="猫咪伙伴设置"><img src="icons/settings-2.svg" alt=""></button></header>
     <div class="feature-content cat-content">
@@ -293,5 +308,8 @@
   <script src="lucky.js"></script>
   <script src="surprise-core.js"></script>
   <script src="surprise.js"></script>
+  <script src="vendor/javascript-astar/astar.js"></script>
+  <script src="link-core.js"></script>
+  <script src="link-game.js"></script>
 </body>
 </html>

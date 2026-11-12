@@ -36,7 +36,7 @@ const sharp = require('sharp');
       await page.goto(pathToFileURL(path.resolve(__dirname, '../app/src/main/assets/index.html')).href);
       const checkLayout = async () => {
         await page.waitForFunction(() => Array.from(document.querySelectorAll('main:not([hidden]) img'))
-          .every(img => img.complete && img.naturalWidth > 0));
+          .every(img => img.closest('.link-tile.empty') || img.complete && img.naturalWidth > 0));
         const problems = await page.evaluate(() => {
           const failures = [];
           if (document.documentElement.scrollWidth > innerWidth) failures.push('horizontal overflow');
@@ -47,6 +47,7 @@ const sharp = require('sharp');
             if (node.scrollWidth > node.clientWidth + 1) failures.push(`clipped button: ${node.id || node.textContent}`);
           }
           for (const node of document.querySelectorAll('main:not([hidden]) img')) {
+            if (node.closest('.link-tile.empty')) continue;
             if (node.getClientRects().length && (!node.complete || !node.naturalWidth)) failures.push(`missing image: ${node.src}`);
           }
           return failures;
@@ -57,12 +58,29 @@ const sharp = require('sharp');
         const width = portrait ? 2160 : 3840, height = portrait ? 3840 : 2160;
         await page.setViewportSize({ width: width / density, height: height / density });
         const label = `${portrait ? 'portrait' : 'landscape'}-${density}x`;
-        for (const name of ['home', 'cat', 'weather', 'notes', 'tasks', 'events', 'timer', 'lucky', 'surprise']) {
+        for (const name of ['home', 'cat', 'weather', 'notes', 'tasks', 'events', 'timer', 'lucky', 'surprise', 'link-game']) {
           await page.evaluate(name => name === 'home' ? window.goHome() : window.openAssistantPage(name), name);
           await page.waitForFunction(() => Array.from(document.querySelectorAll('main:not([hidden]) img')).every(img => img.complete));
           if (name === 'lucky') await page.waitForFunction(() => document.getElementById('lucky-results').getAttribute('aria-busy') === 'false');
           await checkLayout();
-          if (['home', 'cat', 'lucky', 'surprise'].includes(name)) {
+          if (name === 'link-game') {
+            for (const mode of ['cozy', 'classic']) {
+              await page.locator('[data-link-mode=' + mode + ']').tap();
+              if (await page.locator('#link-mask').isVisible()) await page.locator('#link-continue').tap();
+              await page.locator('#link-hint').tap();
+              const pair = await page.locator('.link-tile.hinted').evaluateAll(nodes => nodes.map(node => node.dataset.index));
+              assert.equal(pair.length, 2);
+              const before = Number(await page.locator('#link-remaining').textContent());
+              for (const index of pair) await page.locator('.link-tile[data-index="' + index + '"]').tap();
+              assert.equal(Number(await page.locator('#link-remaining').textContent()), before - 1);
+              assert.equal(await page.locator('.link-tile').evaluateAll(nodes => nodes.every(node => {
+                const box = node.getBoundingClientRect(); return Math.abs(box.width - box.height) < 1;
+              })), true);
+              await checkLayout();
+              await page.screenshot({ path: path.join(output, `${label}-link-game-${mode}.png`), fullPage: true });
+            }
+          }
+          if (['home', 'cat', 'lucky', 'surprise', 'link-game'].includes(name)) {
             const file = path.join(output, `${label}-${name}.png`);
             await page.screenshot({ path: file });
             const metadata = await sharp(file).metadata();
@@ -97,7 +115,7 @@ const sharp = require('sharp');
         assert.equal(await page.locator('#status-tag').textContent(), '已暂停');
         await page.locator('#cancel').tap();
         await checkLayout();
-        console.log(`PASS: physical ${width}x${height}, DPR ${density}, nine pages, touch actions, settings, notes and timer.`);
+        console.log(`PASS: physical ${width}x${height}, DPR ${density}, ten pages, touch actions, settings, notes and timer.`);
       }
       assert.deepEqual(errors, []);
       await context.close();
