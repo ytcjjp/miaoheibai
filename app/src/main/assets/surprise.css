@@ -1,0 +1,45 @@
+.surprise-entry { margin-top:12px; background:#fff3f1; box-shadow:none; }
+.surprise-entry .tool-icon { background:#fff; }
+.surprise-entry .tool-icon img { width:29px; height:29px; }
+.surprise-content { max-width:600px; padding-top:20px; }
+.surprise-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.surprise-heading h2 { margin:5px 0 0; font-size:23px; }
+.surprise-stamps { display:flex; align-items:center; gap:5px; color:#647f73; font-size:12px; white-space:nowrap; }
+.surprise-stamps img { width:17px; height:17px; opacity:.6; }
+.surprise-caption { margin:10px 0 0; min-height:20px; font-size:12px; color:var(--muted); overflow-wrap:anywhere; }
+.surprise-stage { position:relative; width:360px; max-width:100%; height:300px; margin:0 auto; }
+.surprise-cats { position:absolute; width:276px; height:276px; top:-30px; left:calc(50% - 138px); object-fit:contain; }
+.surprise-box-layer { position:absolute; width:256px; height:256px; top:57px; left:calc(50% - 128px); object-fit:contain; }
+.surprise-box-lid { transform-origin:50% 50%; }
+.surprise-stage.opening .surprise-box-base { animation:surprise-wiggle .3s ease-in-out 4; }
+.surprise-stage.opening .surprise-box-lid { animation:surprise-lift 1.6s ease-in-out forwards; }
+.surprise-reward-art { position:absolute; width:190px; height:190px; left:calc(50% - 95px); bottom:-10px; object-fit:contain; }
+.surprise-stage.revealed .surprise-reward-art { animation:surprise-arrive .45s ease-out; }
+.surprise-result { text-align:center; min-height:102px; margin:0 0 14px; }
+.surprise-result h3 { margin:0 0 8px; font-size:20px; }
+.surprise-result p { max-width:400px; margin:0 auto; font-size:13px; line-height:1.8; color:#90786c; overflow-wrap:anywhere; }
+.surprise-result small { display:block; margin-top:8px; color:var(--mint-dark); font-size:12px; min-height:18px; }
+.surprise-status { margin:10px 0 24px; min-height:20px; font-size:12px; line-height:1.7; text-align:center; color:var(--muted); }
+.surprise-gallery-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:22px; border-top:1px solid var(--line); }
+.surprise-gallery-heading h3 { margin:0; font-size:17px; }
+.surprise-gallery-heading span { font-size:12px; color:var(--mint-dark); font-variant-numeric:tabular-nums; }
+.surprise-tabs { margin:15px 0; }
+.surprise-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.surprise-item { position:relative; min-width:0; height:157px; padding:8px 5px; border:1px solid #e7e5e0; border-radius:8px; background:#fff; color:var(--ink); text-align:center; }
+.surprise-item img { display:block; width:84px; max-width:100%; height:84px; margin:auto; object-fit:contain; }
+.surprise-item strong { display:block; min-height:32px; font-size:11px; line-height:16px; font-weight:600; overflow-wrap:anywhere; }
+.surprise-item small { display:block; font-size:10px; color:var(--muted); line-height:15px; }
+.surprise-item.locked { opacity:1; background:#f5f5f2; color:#a6aaa5; }
+.surprise-item.locked img { filter:grayscale(1); opacity:.22; }
+.surprise-gallery-empty { padding:35px 0; text-align:center; font-size:13px; color:var(--muted); }
+.surprise-exchange { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:16px 0 0; }
+.surprise-exchange > span { font-size:12px; color:var(--muted); }
+.surprise-exchange button { flex:none; }
+.surprise-detail-art { display:block; width:220px; height:220px; max-width:100%; margin:0 auto; object-fit:contain; }
+.surprise-detail-story { font-size:14px; line-height:1.9; color:#88746b; overflow-wrap:anywhere; }
+.surprise-detail-meta { font-size:12px; line-height:1.8; color:var(--muted); }
+@keyframes surprise-wiggle { 0%,100% { transform:rotate(0); } 25% { transform:rotate(-4deg); } 75% { transform:rotate(4deg); } }
+@keyframes surprise-lift { 0%,65% { transform:translateY(0) rotate(0); } 80% { transform:translateY(-45px) rotate(-10deg); } 100% { transform:translateY(-75px) rotate(-16deg); opacity:0; } }
+@keyframes surprise-arrive { from { opacity:0; transform:translateY(15px) scale(.85); } to { opacity:1; transform:translateY(0) scale(1); } }
+@media (max-width:340px) { .surprise-gallery { gap:7px; }.surprise-item { height:150px; }.surprise-item img { height:77px; }.surprise-exchange { flex-wrap:wrap; } }
+@media (prefers-reduced-motion:reduce) { .surprise-stage img { animation:none !important; } }

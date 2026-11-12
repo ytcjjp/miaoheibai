@@ -57,12 +57,12 @@ const sharp = require('sharp');
         const width = portrait ? 2160 : 3840, height = portrait ? 3840 : 2160;
         await page.setViewportSize({ width: width / density, height: height / density });
         const label = `${portrait ? 'portrait' : 'landscape'}-${density}x`;
-        for (const name of ['home', 'cat', 'weather', 'notes', 'tasks', 'events', 'timer', 'lucky']) {
+        for (const name of ['home', 'cat', 'weather', 'notes', 'tasks', 'events', 'timer', 'lucky', 'surprise']) {
           await page.evaluate(name => name === 'home' ? window.goHome() : window.openAssistantPage(name), name);
           await page.waitForFunction(() => Array.from(document.querySelectorAll('main:not([hidden]) img')).every(img => img.complete));
           if (name === 'lucky') await page.waitForFunction(() => document.getElementById('lucky-results').getAttribute('aria-busy') === 'false');
           await checkLayout();
-          if (['home', 'cat', 'lucky'].includes(name)) {
+          if (['home', 'cat', 'lucky', 'surprise'].includes(name)) {
             const file = path.join(output, `${label}-${name}.png`);
             await page.screenshot({ path: file });
             const metadata = await sharp(file).metadata();
@@ -97,7 +97,7 @@ const sharp = require('sharp');
         assert.equal(await page.locator('#status-tag').textContent(), '已暂停');
         await page.locator('#cancel').tap();
         await checkLayout();
-        console.log(`PASS: physical ${width}x${height}, DPR ${density}, eight pages, touch actions, settings, notes and timer.`);
+        console.log(`PASS: physical ${width}x${height}, DPR ${density}, nine pages, touch actions, settings, notes and timer.`);
       }
       assert.deepEqual(errors, []);
       await context.close();

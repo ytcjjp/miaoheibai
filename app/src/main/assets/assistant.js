@@ -90,6 +90,10 @@
     } else if (page === 'lucky') {
       window.showAppPage('lucky-page');
       if (window.openLucky) window.openLucky();
+    } else if (page === 'surprise') {
+      window.showAppPage('surprise-page');
+      if (window.refreshCat) window.refreshCat();
+      if (window.openSurprise) window.openSurprise();
     } else if (page === 'cat' || page === 'cat-settings') {
       window.showAppPage('cat-page');
       if (window.refreshCat) window.refreshCat();
@@ -98,6 +102,7 @@
     } else window.showAppPage('home');
   };
   window.assistantBack = function () {
+    if (window.surpriseBack && window.surpriseBack()) return true;
     if (window.catBack && window.catBack()) return true;
     if (!$('editor-overlay').hidden) { closeEditor(); return true; }
     if (!$('calendar-overlay').hidden) { closeCalendar(); return true; }

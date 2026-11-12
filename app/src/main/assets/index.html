@@ -7,6 +7,7 @@
   <title>喵黑白</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="lucky.css">
+  <link rel="stylesheet" href="surprise.css">
 </head>
 <body>
   <main id="home" class="page">
@@ -38,7 +39,7 @@
     <section class="section tools" aria-labelledby="tools-title">
       <div class="section-heading">
           <div><p class="section-kicker">陪你安排好每一刻</p><h2 id="tools-title">今天用什么</h2></div>
-        <span class="section-count" aria-hidden="true">06</span>
+        <span class="section-count" aria-hidden="true">07</span>
       </div>
       <button id="open-timer" class="tool-row" type="button">
         <span class="tool-icon" aria-hidden="true">
@@ -54,6 +55,7 @@
         <button class="mini-tool cat-tool" data-page="cat" type="button"><img id="cat-home-image" src="cat/cat_idle_pink.svg" alt=""><strong>黑白猫伙伴</strong><small id="cat-home-caption">小墨和小银在等你</small></button>
       </div>
       <button class="tool-row lucky-entry" data-page="lucky" type="button"><span class="tool-icon"><img src="icons/paw-print.svg" alt=""></span><span class="tool-copy"><strong>每日幸运数字</strong><small>让小猫捎来一点好运</small></span><span class="arrow" aria-hidden="true">›</span></button>
+      <button class="tool-row surprise-entry" data-page="surprise" type="button"><span class="tool-icon"><img src="surprises/box-lid.svg" alt=""></span><span class="tool-copy"><strong>猫咪拆盲盒</strong><small id="surprise-home-status">今天的小包裹待拆</small></span><span class="arrow" aria-hidden="true">›</span></button>
     </section>
 
     <section id="home-agenda" class="section" hidden><button id="next-event-button" class="agenda-row" type="button"><img src="icons/calendar-days.svg" alt=""><span id="next-event-title"></span><strong id="next-event-time"></strong></button></section>
@@ -175,6 +177,28 @@
     </div>
   </main>
 
+  <main id="surprise-page" class="page" hidden>
+    <header class="timer-head"><button class="icon-button page-back" type="button" aria-label="返回首页" title="返回首页"><img src="icons/chevron-left.svg" alt=""></button><strong>猫咪拆盲盒</strong><span class="head-spacer" aria-hidden="true"></span></header>
+    <div class="feature-content surprise-content">
+      <div class="surprise-heading"><div><p id="surprise-day" class="section-kicker"></p><h2>一份小小的开心</h2></div><span class="surprise-stamps"><img src="icons/paw-print.svg" alt="爪印"><strong id="surprise-stamps">0</strong></span></div>
+      <p id="surprise-caption" class="surprise-caption">小墨和小银带回来的小礼物</p>
+      <div id="surprise-stage" class="surprise-stage" aria-busy="false">
+        <img id="surprise-cats" class="surprise-cats" src="cat/cat_idle_pink.svg" alt="一起准备惊喜的黑白猫伙伴">
+        <img class="surprise-box-layer surprise-box-base" src="surprises/box-base.svg" alt="">
+        <img class="surprise-box-layer surprise-box-lid" src="surprises/box-lid.svg" alt="">
+        <img id="surprise-reward" class="surprise-reward-art" src="surprises/cloud.svg" alt="" hidden>
+      </div>
+      <div class="surprise-result" role="status"><h3 id="surprise-title">今天的小包裹</h3><p id="surprise-story"></p><small id="surprise-reward-note"></small></div>
+      <button id="open-surprise" class="primary-button" type="button">拆开今天的小包裹</button>
+      <p id="surprise-status" class="surprise-status" role="status"></p>
+      <div class="surprise-gallery-heading"><h3>我的小收藏</h3><span id="surprise-count">0 / 12</span></div>
+      <div class="segmented surprise-tabs" role="group" aria-label="收藏筛选"><button data-surprise-filter="all" type="button" aria-pressed="true">全部</button><button data-surprise-filter="owned" type="button" aria-pressed="false">已收藏</button></div>
+      <div id="surprise-gallery" class="surprise-gallery"></div><p id="surprise-gallery-empty" class="surprise-gallery-empty" hidden>小收藏还空着，今天的小包裹已经送到啦。</p>
+      <div class="surprise-exchange"><span id="surprise-exchange-balance">爪印 0 / 3</span><button id="surprise-exchange" class="text-action" type="button" disabled><img src="icons/paw-print.svg" alt="">爪印兑换 · 3</button></div>
+    </div>
+  </main>
+  <div id="surprise-detail" class="sheet-backdrop" hidden><section class="editor-sheet" role="dialog" aria-modal="true" aria-labelledby="surprise-detail-heading"><div class="sheet-heading"><h2 id="surprise-detail-heading"></h2><button id="close-surprise-detail" class="icon-button" type="button" aria-label="关闭小收藏" title="关闭小收藏"><img src="icons/x.svg" alt=""></button></div><img id="surprise-detail-image" class="surprise-detail-art" src="surprises/cloud.svg" alt=""><p id="surprise-detail-story" class="surprise-detail-story"></p><p id="surprise-detail-meta" class="surprise-detail-meta"></p></section></div>
+
   <main id="cat-page" class="page cat-page" hidden>
     <header class="timer-head"><button class="icon-button page-back" aria-label="返回首页" title="返回首页"><img src="icons/chevron-left.svg" alt=""></button><strong>黑白猫伙伴</strong><button id="open-cat-settings" class="icon-button" aria-label="猫咪伙伴设置" title="猫咪伙伴设置"><img src="icons/settings-2.svg" alt=""></button></header>
     <div class="feature-content cat-content">
@@ -267,5 +291,7 @@
   <script src="bgm.js"></script>
   <script src="lucky-core.js"></script>
   <script src="lucky.js"></script>
+  <script src="surprise-core.js"></script>
+  <script src="surprise.js"></script>
 </body>
 </html>
