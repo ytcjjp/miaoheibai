@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import sys
 import unittest
+import urllib.error
 from unittest.mock import patch
 
 
@@ -25,6 +26,19 @@ class _Response(io.BytesIO):
 
 
 class FeishuTests(unittest.TestCase):
+    def test_recipient_formats_are_checked_before_network(self):
+        invalid = (
+            ("email", "me@examplecom", "完整邮箱"),
+            ("email", "me@@example.com", "完整邮箱"),
+            ("open_id", "me@example.com", "ou_"),
+        )
+        for kind, recipient, explanation in invalid:
+            with self.subTest(kind=kind, recipient=recipient):
+                with self.assertRaisesRegex(ValueError, explanation):
+                    module.FeishuNotifier("app", "secret", recipient, kind)
+        self.assertEqual(module.FeishuNotifier("app", "secret", "ou_123abc", "open_id").recipient,
+                         "ou_123abc")
+
     def test_token_cache_and_personal_text_message(self):
         sent = []
 
@@ -51,6 +65,35 @@ class FeishuTests(unittest.TestCase):
         with patch.object(module.urllib.request, "urlopen", return_value=_Response(b'{"code":999,"msg":"denied"}')):
             with self.assertRaisesRegex(module.FeishuError, "denied"):
                 module.FeishuNotifier("app", "secret", "ou_id", "open_id").send("message")
+
+    def test_invalid_email_receiver_has_actionable_error(self):
+        replies = iter((
+            b'{"code":0,"access_token":"token","expires_in":7200}',
+            b'{"code":230034,"msg":"Your request contains an invalid request parameter, ext=invalid receive_id"}',
+        ))
+        with patch.object(module.urllib.request, "urlopen", side_effect=lambda *args, **kwargs: _Response(next(replies))):
+            with self.assertRaisesRegex(module.FeishuError, "绑定在当前飞书账号"):
+                module.FeishuNotifier("app", "secret", "me@example.com").send("message")
+
+    def test_http_400_invalid_email_has_actionable_error(self):
+        def fake_urlopen(request, timeout):
+            if "oauth/v3/token" in request.full_url:
+                return _Response(b'{"code":0,"access_token":"token","expires_in":7200}')
+            body = _Response(b'{"code":230034,"msg":"ext=invalid receive_id"}')
+            raise urllib.error.HTTPError(request.full_url, 400, "Bad Request", {}, body)
+
+        with patch.object(module.urllib.request, "urlopen", side_effect=fake_urlopen):
+            with self.assertRaisesRegex(module.FeishuError, "绑定在当前飞书账号"):
+                module.FeishuNotifier("app", "secret", "me@example.com").send("message")
+
+    def test_invalid_open_id_receiver_has_actionable_error(self):
+        replies = iter((
+            b'{"code":0,"access_token":"token","expires_in":7200}',
+            b'{"code":230001,"msg":"The request you send is not a valid [open_id] or not exists"}',
+        ))
+        with patch.object(module.urllib.request, "urlopen", side_effect=lambda *args, **kwargs: _Response(next(replies))):
+            with self.assertRaisesRegex(module.FeishuError, "当前应用对应"):
+                module.FeishuNotifier("app", "secret", "ou_abc123", "open_id").send("message")
 
     def test_revoked_cached_token_is_refreshed_once(self):
         replies = iter((

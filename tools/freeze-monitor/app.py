@@ -77,8 +77,14 @@ class MonitorApp:
         self.saved_target = str(saved.get("target_exe") or "")
         self.app_id = tk.StringVar(value=str(saved.get("app_id") or ""))
         self.app_secret = tk.StringVar(value=str(saved.get("app_secret") or ""))
-        self.recipient = tk.StringVar(value=str(saved.get("recipient") or ""))
-        self.recipient_type = tk.StringVar(value=saved.get("recipient_type") or "email")
+        saved_type = saved.get("recipient_type") if saved.get("recipient_type") in ("email", "open_id") else "email"
+        self.recipient_type = tk.StringVar(value=saved_type)
+        self.recipient_values = {
+            kind: tk.StringVar(value=str(saved.get("recipient") or "") if kind == saved_type else "")
+            for kind in ("email", "open_id")
+        }
+        self.recipient = self.recipient_values[saved_type]
+        self.recipient_label = tk.StringVar(value="飞书邮箱" if saved_type == "email" else "Open ID")
         self.remember_secret = tk.BooleanVar(value=bool(saved.get("remember_secret")))
         self.minimize_on_start = tk.BooleanVar(value=saved.get("minimize_on_start", True))
         self.target_label = tk.StringVar(value="请选择窗口")
@@ -175,7 +181,8 @@ class MonitorApp:
         ttk.Label(recipient_row, text="收件人类型", width=14).pack(side="left")
         self.type_combo = ttk.Combobox(recipient_row, textvariable=self.recipient_type, values=("email", "open_id"), state="readonly")
         self.type_combo.pack(side="left", fill="x", expand=True)
-        self._field(right, "收件人", self.recipient)
+        self.type_combo.bind("<<ComboboxSelected>>", self._recipient_type_changed)
+        self.recipient_entry = self._field(right, self.recipient_label, self.recipient)
         ttk.Checkbutton(right, text="记住密钥（Windows 加密）", variable=self.remember_secret).pack(anchor="w", pady=(6, 0))
         ttk.Checkbutton(right, text="启动后最小化", variable=self.minimize_on_start).pack(anchor="w")
         config_actions = ttk.Frame(right)
@@ -194,11 +201,22 @@ class MonitorApp:
         self.start_button.pack(side="right", padx=(0, 10))
 
     @staticmethod
-    def _field(parent: ttk.Frame, title: str, variable: tk.StringVar, secret=False) -> None:
+    def _field(parent: ttk.Frame, title: str | tk.StringVar, variable: tk.StringVar, secret=False) -> ttk.Entry:
         row = ttk.Frame(parent)
         row.pack(fill="x", pady=4)
-        ttk.Label(row, text=title, width=14).pack(side="left")
-        ttk.Entry(row, textvariable=variable, show="*" if secret else "").pack(side="left", fill="x", expand=True)
+        if isinstance(title, tk.StringVar):
+            ttk.Label(row, textvariable=title, width=14).pack(side="left")
+        else:
+            ttk.Label(row, text=title, width=14).pack(side="left")
+        entry = ttk.Entry(row, textvariable=variable, show="*" if secret else "")
+        entry.pack(side="left", fill="x", expand=True)
+        return entry
+
+    def _recipient_type_changed(self, unused=None) -> None:
+        kind = self.recipient_type.get()
+        self.recipient = self.recipient_values[kind]
+        self.recipient_label.set("飞书邮箱" if kind == "email" else "Open ID")
+        self.recipient_entry.configure(textvariable=self.recipient)
 
     def _refresh_windows(self) -> None:
         try:

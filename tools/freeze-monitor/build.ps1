@@ -1,4 +1,7 @@
+param([string]$OutputName = '画面卡顿监控器')
+
 $ErrorActionPreference = 'Stop'
+if ($OutputName -notmatch '^[\p{L}\p{N}._-]+$') { throw 'Invalid EXE output name.' }
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
 $venv = Join-Path $root '.toolchain\freeze-monitor-venv'
 $python = Join-Path $venv 'Scripts\python.exe'
@@ -16,7 +19,7 @@ $env:PYTHONDONTWRITEBYTECODE = '1'
 if ($LASTEXITCODE -ne 0) { throw 'Monitor tests failed.' }
 
 & $python -m PyInstaller --noconfirm --clean --onefile --windowed `
-    --name '画面卡顿监控器' --distpath $root --workpath $work --specpath $work `
+    --name $OutputName --distpath $root --workpath $work --specpath $work `
     (Join-Path $PSScriptRoot 'app.py')
 if ($LASTEXITCODE -ne 0) { throw 'EXE build failed.' }
-Write-Host "EXE: $(Join-Path $root '画面卡顿监控器.exe')"
+Write-Host "EXE: $(Join-Path $root "$OutputName.exe")"

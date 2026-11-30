@@ -12,7 +12,7 @@ Windows 桌面工具，监控选定程序窗口内的 5 个自定义区域。每
 ## 飞书准备
 
 1. 在飞书开放平台创建企业自建应用，启用机器人，申请 `im:message:send_as_bot` 权限，发布应用，并将本人加入可用范围。
-2. 在程序中填写 App ID、App Secret、本人飞书邮箱（收件人类型 `email`）或本人对此应用的 Open ID（类型 `open_id`）。先点“发送测试消息”确认真正送达。
+2. 在程序中填写 App ID、App Secret，并选择一种收件人：`email` 填本人飞书账号实际绑定的完整邮箱（域名须含点，例如 `name@example.com`）；`open_id` 填**当前应用对应**、以 `ou_` 开头的用户 Open ID，不要把邮箱填入 Open ID。切换类型时两种输入在本次运行中分别保留。[飞书官方获取 Open ID 指引](https://open.feishu.cn/document/faq/trouble-shooting/how-to-obtain-openid)。先点“发送测试消息”确认真正送达。
 3. App Secret 不会写入 EXE。默认只存在于运行内存；勾选“记住密钥”后会以 Windows 当前用户 DPAPI 加密，保存在 `%APPDATA%\FreezeMonitor\settings.json`。不应在共用账号上启用记住密钥。
 
 群自定义机器人 webhook 不能发送个人单聊。飞书要求长期密钥放在服务端；本单机工具让用户自行输入密钥，DPAPI 只是本机存储保护，不等同服务端保管。
@@ -34,3 +34,5 @@ Windows 桌面工具，监控选定程序窗口内的 5 个自定义区域。每
 ```
 
 脚本使用 Python 3.13，在项目的 `.toolchain` 下创建虚拟环境并安装固定版本依赖，运行单元测试，再将单文件 EXE 输出到项目根目录。无需 Android 设备或模拟器。飞书真实送达须使用用户自己的应用配置点击“发送测试消息”；仓库测试仅模拟接口响应，不包含任何凭据。
+
+旧版 EXE 正在运行时不要覆盖它。可用 `-OutputName '画面卡顿监控器-v1.1'` 在项目根目录生成并列的新版文件，再自行关闭旧版并运行新版。

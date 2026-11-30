@@ -1,10 +1,12 @@
 """Feishu bot direct messages with short-lived tenant-token caching."""
 
 import json
+import re
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from email.utils import parseaddr
 
 
 TOKEN_URL = "https://accounts.feishu.cn/oauth/v3/token"
@@ -23,9 +25,19 @@ class FeishuNotifier:
             raise ValueError("App ID、App Secret 和收件人都不能为空")
         if recipient_type not in ("email", "open_id"):
             raise ValueError("收件人类型无效")
+        recipient = recipient.strip()
+        if recipient_type == "email":
+            parsed = parseaddr(recipient, strict=True)[1]
+            local, separator, domain = recipient.partition("@")
+            if (parsed != recipient or separator != "@" or not local or "@" in domain
+                    or any(char.isspace() for char in recipient)
+                    or "." not in domain or any(not part for part in domain.split("."))):
+                raise ValueError("请填写飞书账号实际绑定的完整邮箱，例如 name@example.com")
+        elif not re.fullmatch(r"ou_[A-Za-z0-9_-]+", recipient):
+            raise ValueError("Open ID 应以 ou_ 开头，不能填写邮箱；请使用当前飞书应用对应的用户 Open ID")
         self.app_id = app_id.strip()
         self.app_secret = app_secret.strip()
-        self.recipient = recipient.strip()
+        self.recipient = recipient
         self.recipient_type = recipient_type
         self._token = ""
         self._expires_at = 0.0
@@ -88,11 +100,27 @@ class FeishuNotifier:
         }
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         try:
-            result = self._request(url, body, "application/json; charset=utf-8", self._access_token())
+            try:
+                result = self._request(url, body, "application/json; charset=utf-8", self._access_token())
+            except FeishuError as exc:
+                if exc.code not in (401, 99991663, 99991665, 99991668):
+                    raise
+                self._token = ""
+                self._expires_at = 0
+                result = self._request(url, body, "application/json; charset=utf-8", self._access_token())
         except FeishuError as exc:
-            if exc.code not in (401, 99991663, 99991665, 99991668):
-                raise
-            self._token = ""
-            self._expires_at = 0
-            result = self._request(url, body, "application/json; charset=utf-8", self._access_token())
+            reason = str(exc).lower()
+            if self.recipient_type == "email" and "invalid receive_id" in reason:
+                raise FeishuError(
+                    "飞书未识别该邮箱收件人。请核对完整邮箱是否绑定在当前飞书账号上，"
+                    "并确认本人在应用可用范围内。", exc.code
+                ) from exc
+            if self.recipient_type == "open_id" and (
+                "open_id" in reason and ("not a valid" in reason or "not exists" in reason)
+            ):
+                raise FeishuError(
+                    "飞书未识别该 Open ID。请获取当前应用对应的用户 Open ID（ou_ 开头），"
+                    "不要填写邮箱。", exc.code
+                ) from exc
+            raise
         return str(result.get("data", {}).get("message_id", ""))

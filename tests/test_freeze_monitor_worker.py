@@ -53,6 +53,32 @@ class _ImmediateThread:
 
 
 class WorkerTests(unittest.TestCase):
+    def test_recipient_mode_switch_preserves_separate_values(self):
+        class Var:
+            def __init__(self, value):
+                self.value = value
+
+            def get(self):
+                return self.value
+
+            def set(self, value):
+                self.value = value
+
+        app = module.MonitorApp.__new__(module.MonitorApp)
+        app.recipient_type = Var("open_id")
+        app.recipient_values = {"email": Var("me@example.com"), "open_id": Var("")}
+        app.recipient_label = Var("飞书邮箱")
+        app.recipient_entry = unittest.mock.Mock()
+        app._recipient_type_changed()
+        self.assertIs(app.recipient, app.recipient_values["open_id"])
+        self.assertEqual(app.recipient_label.get(), "Open ID")
+        self.assertEqual(app.recipient.get(), "")
+        app.recipient.set("ou_abc123")
+        app.recipient_type.set("email")
+        app._recipient_type_changed()
+        self.assertEqual(app.recipient.get(), "me@example.com")
+        self.assertEqual(app.recipient_values["open_id"].get(), "ou_abc123")
+
     def test_latched_alarm_repeats_after_pixels_move(self):
         clock = [0]
         notifier = _Notifier(clock)
