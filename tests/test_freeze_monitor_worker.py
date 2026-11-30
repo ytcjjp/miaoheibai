@@ -53,7 +53,7 @@ class _ImmediateThread:
 
 
 class WorkerTests(unittest.TestCase):
-    def test_recipient_mode_switch_preserves_separate_values(self):
+    def test_config_has_app_scoped_open_id_without_legacy_recipient_fields(self):
         class Var:
             def __init__(self, value):
                 self.value = value
@@ -65,19 +65,26 @@ class WorkerTests(unittest.TestCase):
                 self.value = value
 
         app = module.MonitorApp.__new__(module.MonitorApp)
-        app.recipient_type = Var("open_id")
-        app.recipient_values = {"email": Var("me@example.com"), "open_id": Var("")}
-        app.recipient_label = Var("飞书邮箱")
-        app.recipient_entry = unittest.mock.Mock()
-        app._recipient_type_changed()
-        self.assertIs(app.recipient, app.recipient_values["open_id"])
-        self.assertEqual(app.recipient_label.get(), "Open ID")
-        self.assertEqual(app.recipient.get(), "")
-        app.recipient.set("ou_abc123")
-        app.recipient_type.set("email")
-        app._recipient_type_changed()
-        self.assertEqual(app.recipient.get(), "me@example.com")
-        self.assertEqual(app.recipient_values["open_id"].get(), "ou_abc123")
+        app.app_id = Var(" cli_one ")
+        app.app_secret = Var(" private ")
+        app.recipient_open_id = Var(" ou_abc123 ")
+        app.remember_secret = Var(False)
+        app.minimize_on_start = Var(True)
+        app.saved_target = "target.exe"
+        app.target = None
+        app.regions = {1: (0, 0, .5, .5)}
+        app.notice = Var("")
+
+        config = app._config()
+        self.assertEqual(config["recipient_open_id"], "ou_abc123")
+        self.assertEqual(config["app_id"], "cli_one")
+        self.assertNotIn("recipient", config)
+        self.assertNotIn("recipient_type", config)
+
+        app.app_id.set("cli_two")
+        app._app_id_changed()
+        self.assertEqual(app.recipient_open_id.get(), "")
+        self.assertIn("Open ID", app.notice.get())
 
     def test_latched_alarm_repeats_after_pixels_move(self):
         clock = [0]

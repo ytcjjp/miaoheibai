@@ -7,6 +7,7 @@ import queue
 import threading
 import time
 import tkinter as tk
+import webbrowser
 from datetime import datetime
 from tkinter import messagebox, ttk
 
@@ -26,6 +27,7 @@ SAMPLE_SECONDS = 2
 FREEZE_SECONDS = 60
 REMINDER_SECONDS = 120
 REGION_COLORS = ("#13766f", "#d18434", "#426b9b", "#a85e77", "#6b7c43")
+OPEN_ID_HELP_URL = "https://open.feishu.cn/document/faq/trouble-shooting/how-to-obtain-openid"
 
 
 def _sample_region(image: Image.Image, rect: tuple[float, ...]) -> bytes:
@@ -77,14 +79,7 @@ class MonitorApp:
         self.saved_target = str(saved.get("target_exe") or "")
         self.app_id = tk.StringVar(value=str(saved.get("app_id") or ""))
         self.app_secret = tk.StringVar(value=str(saved.get("app_secret") or ""))
-        saved_type = saved.get("recipient_type") if saved.get("recipient_type") in ("email", "open_id") else "email"
-        self.recipient_type = tk.StringVar(value=saved_type)
-        self.recipient_values = {
-            kind: tk.StringVar(value=str(saved.get("recipient") or "") if kind == saved_type else "")
-            for kind in ("email", "open_id")
-        }
-        self.recipient = self.recipient_values[saved_type]
-        self.recipient_label = tk.StringVar(value="飞书邮箱" if saved_type == "email" else "Open ID")
+        self.recipient_open_id = tk.StringVar(value=str(saved.get("recipient_open_id") or ""))
         self.remember_secret = tk.BooleanVar(value=bool(saved.get("remember_secret")))
         self.minimize_on_start = tk.BooleanVar(value=saved.get("minimize_on_start", True))
         self.target_label = tk.StringVar(value="请选择窗口")
@@ -95,6 +90,7 @@ class MonitorApp:
 
         self._style()
         self._build_ui()
+        self.app_id.trace_add("write", self._app_id_changed)
         self._refresh_windows()
         self.root.after(150, self._drain_events)
 
@@ -176,13 +172,8 @@ class MonitorApp:
         ttk.Label(right, text="飞书通知", style="Section.TLabel").pack(anchor="w", pady=(0, 7))
         self._field(right, "App ID", self.app_id)
         self._field(right, "App Secret", self.app_secret, secret=True)
-        recipient_row = ttk.Frame(right)
-        recipient_row.pack(fill="x", pady=4)
-        ttk.Label(recipient_row, text="收件人类型", width=14).pack(side="left")
-        self.type_combo = ttk.Combobox(recipient_row, textvariable=self.recipient_type, values=("email", "open_id"), state="readonly")
-        self.type_combo.pack(side="left", fill="x", expand=True)
-        self.type_combo.bind("<<ComboboxSelected>>", self._recipient_type_changed)
-        self.recipient_entry = self._field(right, self.recipient_label, self.recipient)
+        self._field(right, "本人 Open ID", self.recipient_open_id)
+        ttk.Button(right, text="获取 Open ID", command=lambda: webbrowser.open(OPEN_ID_HELP_URL)).pack(anchor="e")
         ttk.Checkbutton(right, text="记住密钥（Windows 加密）", variable=self.remember_secret).pack(anchor="w", pady=(6, 0))
         ttk.Checkbutton(right, text="启动后最小化", variable=self.minimize_on_start).pack(anchor="w")
         config_actions = ttk.Frame(right)
@@ -212,11 +203,10 @@ class MonitorApp:
         entry.pack(side="left", fill="x", expand=True)
         return entry
 
-    def _recipient_type_changed(self, unused=None) -> None:
-        kind = self.recipient_type.get()
-        self.recipient = self.recipient_values[kind]
-        self.recipient_label.set("飞书邮箱" if kind == "email" else "Open ID")
-        self.recipient_entry.configure(textvariable=self.recipient)
+    def _app_id_changed(self, *unused) -> None:
+        if self.recipient_open_id.get():
+            self.recipient_open_id.set("")
+            self.notice.set("应用已更换，请填写新应用对应的本人 Open ID")
 
     def _refresh_windows(self) -> None:
         try:
@@ -399,8 +389,7 @@ class MonitorApp:
         return {
             "app_id": self.app_id.get().strip(),
             "app_secret": self.app_secret.get().strip(),
-            "recipient": self.recipient.get().strip(),
-            "recipient_type": self.recipient_type.get(),
+            "recipient_open_id": self.recipient_open_id.get().strip(),
             "remember_secret": self.remember_secret.get(),
             "minimize_on_start": self.minimize_on_start.get(),
             "target_exe": self.target.exe_path if self.target else self.saved_target,
@@ -416,7 +405,8 @@ class MonitorApp:
 
     def _test_notification(self) -> None:
         try:
-            notifier = FeishuNotifier(**{key: self._config()[key] for key in ("app_id", "app_secret", "recipient", "recipient_type")})
+            config = self._config()
+            notifier = FeishuNotifier(config["app_id"], config["app_secret"], config["recipient_open_id"])
         except ValueError as exc:
             messagebox.showwarning("飞书配置", str(exc), parent=self.root)
             return
@@ -440,7 +430,7 @@ class MonitorApp:
             return
         try:
             config = self._config()
-            notifier = FeishuNotifier(**{key: config[key] for key in ("app_id", "app_secret", "recipient", "recipient_type")})
+            notifier = FeishuNotifier(config["app_id"], config["app_secret"], config["recipient_open_id"])
         except ValueError as exc:
             messagebox.showwarning("飞书配置", str(exc), parent=self.root)
             return

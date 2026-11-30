@@ -43,6 +43,15 @@ def load() -> dict:
     if not SETTINGS_PATH.exists():
         return {}
     data = json.loads(SETTINGS_PATH.read_text(encoding="utf-8"))
+    legacy_recipient = data.pop("recipient", None)
+    legacy_type = data.pop("recipient_type", None)
+    app_id = data.get("app_id") or ""
+    if "recipient_open_id" not in data and legacy_type == "open_id" and legacy_recipient:
+        data["recipient_open_id"] = legacy_recipient
+        data["recipient_app_id"] = app_id
+    if data.get("recipient_app_id") != app_id:
+        data["recipient_open_id"] = ""
+        data["recipient_app_id"] = ""
     encrypted = data.pop("encrypted_secret", None)
     if encrypted:
         try:
@@ -56,8 +65,10 @@ def load() -> dict:
 
 def save(data: dict) -> None:
     settings = {key: data.get(key) for key in (
-        "app_id", "recipient", "recipient_type", "target_exe", "regions", "minimize_on_start"
+        "app_id", "target_exe", "regions", "minimize_on_start"
     )}
+    settings["recipient_open_id"] = str(data.get("recipient_open_id") or "").strip()
+    settings["recipient_app_id"] = settings["app_id"] if settings["recipient_open_id"] else ""
     if data.get("remember_secret") and data.get("app_secret"):
         encrypted = _protect(data["app_secret"].encode("utf-8"))
         settings["encrypted_secret"] = base64.b64encode(encrypted).decode("ascii")
