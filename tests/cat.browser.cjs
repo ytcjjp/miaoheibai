@@ -38,7 +38,7 @@ const sharp = require('sharp');
   });
   try {
     await page.goto(pathToFileURL(path.resolve(__dirname, '../app/src/main/assets/index.html')).href);
-    assert.equal(await page.locator('#memory-page,[data-page=memory]').count(), 0);
+    assert.equal(await page.locator('#memory-page,[data-page=memory]').count(), 2);
     await page.locator('[data-page=cat]').click();
     assert.equal(await page.locator('#cat-name').textContent(), '小墨和小银');
     assert.match(await page.locator('#cat-image').getAttribute('alt'), /纯黑猫.*银渐层白猫/);

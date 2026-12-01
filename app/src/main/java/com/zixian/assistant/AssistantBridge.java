@@ -32,6 +32,26 @@ final class AssistantBridge {
 
     @JavascriptInterface public String savePlanner(String json) { return PlannerStore.save(activity, json); }
 
+    @JavascriptInterface public String memoryState() {
+        try { return MemoryCleaner.snapshot(activity).toString(); }
+        catch (Exception error) { return "{\"error\":\"系统未允许读取运存信息\"}"; }
+    }
+    @JavascriptInterface public void memoryApps() { memorySubmit("apps", () -> MemoryCleaner.appList(activity)); }
+    @JavascriptInterface public void cleanMemory() { memorySubmit("clean", () -> MemoryCleaner.clean(activity)); }
+    @JavascriptInterface public void saveMemoryProtection(String raw) { memorySubmit("protection", () -> MemoryCleaner.saveProtection(activity, raw)); }
+    @JavascriptInterface public void openMemoryManager() {
+        launch(MemoryCleaner.managerIntent(activity), "", "无法打开系统管家，请从系统设置进入应用管理");
+    }
+    @JavascriptInterface public void openMemoryAppSettings() {
+        launch(new Intent(android.provider.Settings.ACTION_MANAGE_APPLICATIONS_SETTINGS), "", "系统未提供应用管理入口");
+    }
+    private void memorySubmit(String action, Work task) {
+        executor.submit(() -> {
+            try { activity.reply("memory:" + action, task.run()); }
+            catch (Exception error) { error("memory:" + action, error instanceof SecurityException || error.getMessage() == null ? "系统未允许完成此次操作，请使用系统管家" : error.getMessage()); }
+        });
+    }
+
     @JavascriptInterface public void searchCity(String query) {
         submit("citySearch", () -> new JSONObject().put("query", query).put("cities", WeatherRepository.search(query)));
     }

@@ -58,7 +58,7 @@ const sharp = require('sharp');
         const width = portrait ? 2160 : 3840, height = portrait ? 3840 : 2160;
         await page.setViewportSize({ width: width / density, height: height / density });
         const label = `${portrait ? 'portrait' : 'landscape'}-${density}x`;
-        for (const name of ['home', 'cat', 'weather', 'notes', 'tasks', 'events', 'timer', 'lucky', 'surprise', 'link-game', 'meal', 'cookbook', 'recipe']) {
+        for (const name of ['home', 'cat', 'weather', 'notes', 'tasks', 'events', 'timer', 'lucky', 'surprise', 'link-game', 'meal', 'cookbook', 'recipe', 'memory']) {
           if (name === 'recipe') await page.locator('.recipe-row').first().tap();
           else await page.evaluate(name => name === 'home' ? window.goHome() : window.openAssistantPage(name), name);
           if (name === 'meal') { await page.locator('#meal-draw').tap(); await page.waitForFunction(() => !document.getElementById('meal-draw').disabled); }
@@ -82,7 +82,7 @@ const sharp = require('sharp');
               await page.screenshot({ path: path.join(output, `${label}-link-game-${mode}.png`), fullPage: true });
             }
           }
-          if (['home', 'cat', 'lucky', 'surprise', 'link-game', 'meal', 'cookbook', 'recipe'].includes(name)) {
+          if (['home', 'cat', 'lucky', 'surprise', 'link-game', 'meal', 'cookbook', 'recipe', 'memory'].includes(name)) {
             const file = path.join(output, `${label}-${name}.png`);
             await page.screenshot({ path: file });
             const metadata = await sharp(file).metadata();
@@ -117,7 +117,7 @@ const sharp = require('sharp');
         assert.equal(await page.locator('#status-tag').textContent(), '已暂停');
         await page.locator('#cancel').tap();
         await checkLayout();
-        console.log(`PASS: physical ${width}x${height}, DPR ${density}, thirteen pages, touch actions, settings, notes, meals and timer.`);
+        console.log(`PASS: physical ${width}x${height}, DPR ${density}, fourteen pages, touch actions, settings, notes, meals and timer.`);
       }
       assert.deepEqual(errors, []);
       await context.close();

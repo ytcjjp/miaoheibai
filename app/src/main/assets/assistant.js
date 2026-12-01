@@ -105,6 +105,9 @@
     } else if (page === 'cookbook') {
       window.showAppPage('cookbook-page');
       if (window.openCookbook) window.openCookbook();
+    } else if (page === 'memory') {
+      window.showAppPage('memory-page');
+      if (window.openMemory) window.openMemory();
     } else if (page === 'cat' || page === 'cat-settings') {
       window.showAppPage('cat-page');
       if (window.refreshCat) window.refreshCat();
@@ -310,7 +313,8 @@
     call('refreshWeather', [], 'weather');
   }
   window.onAssistantResult = function (topic, result) {
-    if (topic === 'citySearch') renderCities(result);
+    if (topic.indexOf('memory:') === 0 && window.receiveMemoryResult) window.receiveMemoryResult(topic.slice(7), result);
+    else if (topic === 'citySearch') renderCities(result);
     else if (topic === 'weather') {
       $('refresh-weather').disabled = false;
       if (result.city) weather = result;

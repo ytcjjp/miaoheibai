@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="surprise.css">
   <link rel="stylesheet" href="link-game.css">
   <link rel="stylesheet" href="meal.css">
+  <link rel="stylesheet" href="memory.css">
 </head>
 <body>
   <main id="home" class="page">
@@ -41,7 +42,7 @@
     <section class="section tools" aria-labelledby="tools-title">
       <div class="section-heading">
           <div><p class="section-kicker">陪你安排好每一刻</p><h2 id="tools-title">今天用什么</h2></div>
-        <span class="section-count" aria-hidden="true">09</span>
+        <span class="section-count" aria-hidden="true">10</span>
       </div>
       <button id="open-timer" class="tool-row" type="button">
         <span class="tool-icon" aria-hidden="true">
@@ -60,6 +61,7 @@
       <button class="tool-row surprise-entry" data-page="surprise" type="button"><span class="tool-icon"><img src="surprises/box-lid.svg" alt=""></span><span class="tool-copy"><strong>猫咪拆盲盒</strong><small id="surprise-home-status">今天的小包裹待拆</small></span><span class="arrow" aria-hidden="true">›</span></button>
       <button class="tool-row link-entry" data-page="link-game" type="button"><span class="tool-icon"><img src="link-cats/cat-0.svg" alt=""></span><span class="tool-copy"><strong>猫猫连连看</strong><small>给可爱的猫猫找个同伴</small></span><span class="arrow" aria-hidden="true">›</span></button>
       <button class="tool-row meal-entry" data-page="meal" type="button"><span class="tool-icon"><img src="icons/utensils.svg" alt=""></span><span class="tool-copy"><strong>今天吃什么</strong><small>一素一荤一小炒一汤</small></span><span class="arrow" aria-hidden="true">›</span></button>
+      <button class="tool-row memory-entry" data-page="memory" type="button"><span class="tool-icon"><img src="icons/refresh-cw.svg" alt=""></span><span class="tool-copy"><strong>运存整理</strong><small>查看运存，整理可回收后台</small></span><span class="arrow" aria-hidden="true">›</span></button>
     </section>
 
     <section id="home-agenda" class="section" hidden><button id="next-event-button" class="agenda-row" type="button"><img src="icons/calendar-days.svg" alt=""><span id="next-event-title"></span><strong id="next-event-time"></strong></button></section>
@@ -235,6 +237,21 @@
     <div class="feature-content recipe-content"><h1 id="recipe-name" class="recipe-name"></h1><p id="recipe-meta" class="recipe-meta"></p><img id="recipe-cover" class="recipe-cover" src="link-cats/cat-2.svg" alt="" hidden><p id="recipe-image-note" class="food-source"></p><div id="recipe-sections"></div><details class="food-source recipe-credits"><summary>菜谱与图片来源</summary><p id="recipe-source"></p><p id="recipe-photo-credit"></p></details></div>
   </main>
 
+  <main id="memory-page" class="page" hidden>
+    <header class="timer-head"><button class="icon-button page-back" type="button" aria-label="返回首页" title="返回首页"><img src="icons/chevron-left.svg" alt=""></button><strong>运存整理</strong><button id="memory-refresh" class="icon-button" type="button" aria-label="刷新运存信息" title="刷新运存信息"><img src="icons/refresh-cw.svg" alt=""></button></header>
+    <div class="feature-content memory-content">
+      <div class="memory-heading"><div><h2>给后台理理毛</h2><p id="memory-platform">手机运存小助手</p></div><img src="cat/cat_idle_pink.svg" alt="陪你整理的黑白猫"></div>
+      <div id="memory-summary" class="memory-summary" hidden><small>当前可用运存</small><strong id="memory-available">—</strong><progress id="memory-meter" value="0" max="100" aria-label="当前运存占用"></progress><div class="memory-totals"><span id="memory-total"></span><span id="memory-used"></span></div></div>
+      <p id="memory-limit" class="memory-copy">普通应用无法把整机运存清空，也不能保证重启般流畅。可以尝试整理可回收后台，或进入手机自带管家。</p>
+      <button id="memory-clean" class="primary-button" type="button" aria-busy="false" disabled>一键整理运存</button>
+      <p id="memory-status" class="memory-status" role="status"></p>
+      <section id="memory-result" class="memory-result" hidden aria-labelledby="memory-result-heading"><h3 id="memory-result-heading">最近一次整理</h3><dl><dt>整理前可用</dt><dd id="memory-before"></dd><dt>整理后可用</dt><dd id="memory-after"></dd><dt>可用运存变化</dt><dd id="memory-change"></dd><dt>提交回收请求</dt><dd id="memory-requests"></dd></dl><p id="memory-result-copy"></p></section>
+      <p class="memory-copy">安卓会保留系统需要的运存，整理后台不等同于重启，也不能保证提速。</p>
+      <div class="memory-links"><button id="memory-manager" class="text-action" type="button" hidden>打开系统管家</button><button id="memory-system-settings" class="text-action" type="button">系统应用管理</button></div>
+      <details class="memory-protection"><summary>清理保护名单</summary><p class="memory-copy">系统应用、喵黑白、酷我音乐、桌面、已启用输入法等自动跳过。微信、QQ 默认保护，可自行调整。</p><p id="memory-app-count" class="memory-copy">应用列表需在安卓手机查看。</p><div class="search-box memory-search"><img src="icons/search.svg" alt=""><input id="memory-search" type="search" maxlength="100" aria-label="搜索保护应用" placeholder="搜索应用"></div><div id="memory-app-list" class="memory-app-list"></div><p id="memory-app-empty" class="memory-app-empty" hidden>没有匹配的可见应用，或系统未开放应用列表。</p></details>
+    </div>
+  </main>
+
   <main id="cat-page" class="page cat-page" hidden>
     <header class="timer-head"><button class="icon-button page-back" aria-label="返回首页" title="返回首页"><img src="icons/chevron-left.svg" alt=""></button><strong>黑白猫伙伴</strong><button id="open-cat-settings" class="icon-button" aria-label="猫咪伙伴设置" title="猫咪伙伴设置"><img src="icons/settings-2.svg" alt=""></button></header>
     <div class="feature-content cat-content">
@@ -336,5 +353,6 @@
   <script src="recipes/photo-credits.js"></script>
   <script src="meal-core.js"></script>
   <script src="meal.js"></script>
+  <script src="memory.js"></script>
 </body>
 </html>

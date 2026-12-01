@@ -91,7 +91,7 @@ const core = require('../app/src/main/assets/assistant-core.js');
     await page.locator('#planner-list').getByText('日历中的约定', { exact: true }).click();
     await page.locator('#item-calendar').click();
     assert.equal(await page.evaluate(() => window.__nativeCalls.filter(x => x[0] === 'calendar').length), 1);
-    assert.equal(await page.locator('[data-page="memory"], #memory-page').count(), 0);
+    assert.equal(await page.locator('[data-page="memory"], #memory-page').count(), 2);
     await open('notes');
     assert.equal(await page.locator('.record').count(), 1);
     await open('home');
